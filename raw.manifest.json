@@ -1,0 +1,3163 @@
+{
+ "folder_name": "raw",
+ "zip_sha256": "44b0fb64f61c09c0101b4ffaa0997d2eafd230c4b3995b28d522b59ea5169e02",
+ "parts": [
+  {
+   "name": "raw.zip.part001",
+   "sha256": "f847a779420db50c529cc2e28ad5f557f2a7fb0ad751fa91a24a56c906f7b6c0"
+  },
+  {
+   "name": "raw.zip.part002",
+   "sha256": "70734bf7231dde2c9a24884923f42f6777b5db7c4d7c6cdc9791e3799636502e"
+  },
+  {
+   "name": "raw.zip.part003",
+   "sha256": "844e4433cd99ca6e4e99ce524a342c20d510cf5fc2c659c93b1a4ad8ee878d49"
+  },
+  {
+   "name": "raw.zip.part004",
+   "sha256": "617199a40bf4f91f4c3ebd17c31a126e23f1c82525f31c797dbbc2f73d257531"
+  },
+  {
+   "name": "raw.zip.part005",
+   "sha256": "4cd363ec7662ac0ce26df6847e32d4ab64ccb5f4f31cfd9a7e38eb688f1bf52c"
+  },
+  {
+   "name": "raw.zip.part006",
+   "sha256": "8a4e7df999ddd5ddc0b93ef1adaa2240e00b1af40d974d49e4b204af80923b7f"
+  },
+  {
+   "name": "raw.zip.part007",
+   "sha256": "1311122e52563d4532221f75cbd09d57e91a19b068b3ae564a133898b3444b98"
+  },
+  {
+   "name": "raw.zip.part008",
+   "sha256": "7f4425dd70c1d202af08afb05b1cd8f3e18c47464a435deb70b5815aca374c6d"
+  },
+  {
+   "name": "raw.zip.part009",
+   "sha256": "9c12b6641cfc20a907f86baa86eb71f4c9fc74b56d478e1c22205948613867a0"
+  },
+  {
+   "name": "raw.zip.part010",
+   "sha256": "d4db3cf0bf0ed1f3838ce95069a7121a74c27c52a105238c622272b79929fdf0"
+  },
+  {
+   "name": "raw.zip.part011",
+   "sha256": "20977222f48cebcfb8b7cc6047e0c9545ed5ce166beeeb10f547b2717167b250"
+  },
+  {
+   "name": "raw.zip.part012",
+   "sha256": "65dc3c6885097fa0f7acb28c6a7cfa6af74f0365d2fd1be99620e023aec7a9b0"
+  },
+  {
+   "name": "raw.zip.part013",
+   "sha256": "bcd2edef39a9d2a0b9f9eaff822461fc12f3f95388f730cc2815e6b2ab0abcb4"
+  },
+  {
+   "name": "raw.zip.part014",
+   "sha256": "5d6752d15a88926662350071ffde0b37a13fe93b36f9bfa41112ad6381dbee4d"
+  },
+  {
+   "name": "raw.zip.part015",
+   "sha256": "53d82a99af20736caf33546384c4f9f93ac5c1357c95eea95ab67374f113507e"
+  },
+  {
+   "name": "raw.zip.part016",
+   "sha256": "93510bc2fbb383d757d89e49a279e8effd6d424230a51a96e27acfdbd8191524"
+  },
+  {
+   "name": "raw.zip.part017",
+   "sha256": "8c7b8140891cddaf6b1589cf644dcd5becba0094b5164a698918bd304732d518"
+  },
+  {
+   "name": "raw.zip.part018",
+   "sha256": "1cb676688add96d9aae6811fbf11641f3936a732798a28a9aa77b6f3247d55a1"
+  },
+  {
+   "name": "raw.zip.part019",
+   "sha256": "6082ab2370b0b66c6c895a2e2db84c56ca50ba440dfbc4929ad3505d8b9be72f"
+  },
+  {
+   "name": "raw.zip.part020",
+   "sha256": "a2b6a58fe12f3d7249ec2849406ee726ff50bd1010528b858bc4c661e485eccc"
+  },
+  {
+   "name": "raw.zip.part021",
+   "sha256": "e7c9b2e37fec081c8853d11194c91d407d179b9ad0bdec96cb6249f61e66cb91"
+  },
+  {
+   "name": "raw.zip.part022",
+   "sha256": "64894d32ad616c7ef472e50f2b0e1836dd2eb8e1814aae7d453c48251ffbcc85"
+  },
+  {
+   "name": "raw.zip.part023",
+   "sha256": "33ae344ba7728802cb1623c0ded52677d2637866c7f42a6180f039b96e649c0e"
+  },
+  {
+   "name": "raw.zip.part024",
+   "sha256": "4ad6fb5916933d477f886956648de7f1305f3e5aae43e4c86056d8e3862370a3"
+  },
+  {
+   "name": "raw.zip.part025",
+   "sha256": "96ddb49c2190900eb154a7eb7f70e654eed4b6154ac2dfe7d3f1265a36eed8c4"
+  },
+  {
+   "name": "raw.zip.part026",
+   "sha256": "05b1121b23ff9302273d0e554b45795f102353518b808e13f39835bc1e24c8ba"
+  },
+  {
+   "name": "raw.zip.part027",
+   "sha256": "4fdb82a4afe9a1e60e4e96c1d26cb56cf7f69592727287b03f65e83d2c71e4a5"
+  },
+  {
+   "name": "raw.zip.part028",
+   "sha256": "b60ad4938a86cb224576a92704a17812ec125196b86beb3f313fc606f11f2feb"
+  },
+  {
+   "name": "raw.zip.part029",
+   "sha256": "5a77adb79982c3ee62fe457da1642c4fa2343ad3a537ff55626020046bad377a"
+  },
+  {
+   "name": "raw.zip.part030",
+   "sha256": "70954f6435582c8e98bbca88437630275ab62bfd9233004c2df72a43dc2379d2"
+  },
+  {
+   "name": "raw.zip.part031",
+   "sha256": "adab3006655fdc36b89ad49fdd14e92d3d00dc462a825370dcd8047460a49444"
+  },
+  {
+   "name": "raw.zip.part032",
+   "sha256": "0b144bf9627831622e058b1afcc0cacc67891325dc9c9cffb32f689dc751bfc0"
+  },
+  {
+   "name": "raw.zip.part033",
+   "sha256": "a81d293a8d9ff9559d5d7b907c209d2ef3c46573115f51379569e8e800f26a7b"
+  },
+  {
+   "name": "raw.zip.part034",
+   "sha256": "94256cacd3881809bf485a116ff65ef638f0d4d8c3c2d1be292044d748dad882"
+  },
+  {
+   "name": "raw.zip.part035",
+   "sha256": "3fac2bbc0806521ae5b1a9b7c3de9289e6ec15014c33eaf5aa8514a1d09cb65f"
+  },
+  {
+   "name": "raw.zip.part036",
+   "sha256": "04f3df8885c9a204412ceb04ae0306cc8195693c37fa9add08cf923d952f30d2"
+  },
+  {
+   "name": "raw.zip.part037",
+   "sha256": "a74b89e05d34553868c20663aa77d202a49f4f102ac952f2a957eb4a940ad5a3"
+  },
+  {
+   "name": "raw.zip.part038",
+   "sha256": "51a5805b7de4b2788d4e129fedb6fda27aac32e974efb1b0cd6744984ca05c78"
+  },
+  {
+   "name": "raw.zip.part039",
+   "sha256": "f6d122628f20b4bb7de2cbaeb0b5c9f3c3cde7e67a54589fe556d55b44b5210d"
+  },
+  {
+   "name": "raw.zip.part040",
+   "sha256": "6c26949e54bed693bed6c9dcfd9aee9b4b79876358f1c88ebdbe32bd0f657306"
+  },
+  {
+   "name": "raw.zip.part041",
+   "sha256": "2d046349309b18f7ddafcb0e83d8c8b0ee998aafd05ab864f97f8307c3bc37d4"
+  },
+  {
+   "name": "raw.zip.part042",
+   "sha256": "ead232f9c79d3adabd9c916f08f03badfc4e487fedc252174b12f54d4d4441df"
+  },
+  {
+   "name": "raw.zip.part043",
+   "sha256": "6704edc98c7dc9b2e785e0df918aaf48958d930d324cd13f260ab31b39e5e5db"
+  },
+  {
+   "name": "raw.zip.part044",
+   "sha256": "0bf29a481e92756e42c3a214aa2fcc6d4561a9e4864eb1c28816acd6c396fb26"
+  },
+  {
+   "name": "raw.zip.part045",
+   "sha256": "6614862d06e8f0d29893ab6809aa49607bd7043387ef1f47035ca1e6c2eb317d"
+  },
+  {
+   "name": "raw.zip.part046",
+   "sha256": "dd4b686d0741dbd492170a161cf5bbb4add573f65d8f6c882abb08f3a1d019c5"
+  },
+  {
+   "name": "raw.zip.part047",
+   "sha256": "f64e15796e422f3f933445e1f6c354e697c6ad867c1fc16530740dba1acbeb6a"
+  },
+  {
+   "name": "raw.zip.part048",
+   "sha256": "0e6d3a854c6ac53a92c75e88233d710cec71c57b9bb4ed4ef6697e82c76a29c9"
+  },
+  {
+   "name": "raw.zip.part049",
+   "sha256": "f9544be149b5e149ecc617a2177598cf376af61546a8a906c203ef9add9e7766"
+  },
+  {
+   "name": "raw.zip.part050",
+   "sha256": "de39febaafa7e5a9d46cda11298c4e7e85759b5563c6f43fa6fc24cb7437fa22"
+  },
+  {
+   "name": "raw.zip.part051",
+   "sha256": "913d0f7d186cb5cb7d4695c8e42b254b5abdbaf89fd3fe88e8199996f1fc9939"
+  },
+  {
+   "name": "raw.zip.part052",
+   "sha256": "d7ca8e5dd2512b45a9bc72ef4e98fdb27811970d8370b693f570e6b2ef341e3a"
+  },
+  {
+   "name": "raw.zip.part053",
+   "sha256": "a83fd802df2288ca904eed14480ca82135fe355b9d937c09ed54b46db112ff7a"
+  },
+  {
+   "name": "raw.zip.part054",
+   "sha256": "94c23ee6c734016fa701dd10b6722de7372f2cf901c2ce5a1067c87955c26ba2"
+  },
+  {
+   "name": "raw.zip.part055",
+   "sha256": "ea2a79117934fd2f6d82ef5e29542b5ce7467aba5a0eaf5d4594e34d10014d2c"
+  },
+  {
+   "name": "raw.zip.part056",
+   "sha256": "2ab927e07510b59ec0b1ffeb3a10e2a03da23d16181de4d1b724b8a6fd7baedb"
+  },
+  {
+   "name": "raw.zip.part057",
+   "sha256": "706db13024e8d0b5a4ca0c3a0321bd1ce186d617d40a9a044c0b62aa1ec6e80f"
+  },
+  {
+   "name": "raw.zip.part058",
+   "sha256": "1b46fb0103330ed56c490fb3d003a33f4e4c8e20d5df6139a70a53a8f4a9184e"
+  },
+  {
+   "name": "raw.zip.part059",
+   "sha256": "ae09a866af3c718cf1f9ee08567ad1e83ec2440db3f3358e4c7a2467a0554900"
+  },
+  {
+   "name": "raw.zip.part060",
+   "sha256": "b48b1420d890de04e28d9933cb3e4e26d3a3c553880a548af039e2e205f3792b"
+  },
+  {
+   "name": "raw.zip.part061",
+   "sha256": "418a5313e2109ca45ed1779b2875a5793c73f6530ced639178be3a7f594f42b6"
+  },
+  {
+   "name": "raw.zip.part062",
+   "sha256": "3ef8571a5b6393509d9953d2ebefed2a75c15baf38c58bcdebbcd13e181022e2"
+  },
+  {
+   "name": "raw.zip.part063",
+   "sha256": "846238c42d994507907674ff1025a159ca0ab68a3d47aeb17d31c337f8f5cfac"
+  },
+  {
+   "name": "raw.zip.part064",
+   "sha256": "92890636c5867c5abd472c9b3aef5e0463164cabe554ed94217411ac3893dd80"
+  },
+  {
+   "name": "raw.zip.part065",
+   "sha256": "7ea99f135791664058e9e87273aa13fdd4c2d1f1ab3ea4ffa9650640ee8e6240"
+  }
+ ],
+ "files": [
+  {
+   "path": "BAJAJ/AGM presentation/FY23-24/Bajaj Finance Ltd - 36th Annual General Meeting.pdf",
+   "bytes": 483464,
+   "sha256": "8298a40c6645be00895b87d1d2231d66fd2e69f3e8fffa91298bb6738337b987"
+  },
+  {
+   "path": "BAJAJ/AGM presentation/FY23-24/Bajaj Finance Select Financial and Business Metrics.xlsx",
+   "bytes": 62424,
+   "sha256": "97551b703918fb83a981652bacd8da5df11cdaf50cc69fd7da2bc147fdad1a9f"
+  },
+  {
+   "path": "BAJAJ/AGM presentation/FY24-25/BFS Investor Day Presentation \u2013 BFL.pdf",
+   "bytes": 493317,
+   "sha256": "4982c2064f0f68df7186d2b0db4fcad18777bb844259776e757bac713fa01938"
+  },
+  {
+   "path": "BAJAJ/AGM presentation/FY24-25/Bajaj Finance Ltd \u2013 37th Annual General Meeting.pdf",
+   "bytes": 714173,
+   "sha256": "3c25840787b4a2d66e7598cec7550bf692cbe39d5ca8992c7d5b18a3e7f8bc1b"
+  },
+  {
+   "path": "BAJAJ/AGM presentation/FY24-25/Bajaj Finance Select Financial and Business Metrics.xlsx",
+   "bytes": 68904,
+   "sha256": "e67eaec23cd035af6224535f59c2aa07ff0fc005c3fd7afbcc24b97c2a2a0c9f"
+  },
+  {
+   "path": "BAJAJ/AGM presentation/FY25-26/BFS Investor Day Investor Presentation - BFL.pdf",
+   "bytes": 5140316,
+   "sha256": "db45847f521f943007a986be3f3a096cf8b07881c4fe1ff827dacffe5b6e0bec"
+  },
+  {
+   "path": "BAJAJ/AGM presentation/FY25-26/Bajaj Finance Ltd - 38th Annual General Meeting.pdf",
+   "bytes": 1276919,
+   "sha256": "575d72fb565267c489bccc3612f8ac227298303a4ca7eeca16e23e6f7b0d37aa"
+  },
+  {
+   "path": "BAJAJ/AGM presentation/FY25-26/Bajaj Finance Select Finance and Business Metrics.xlsx",
+   "bytes": 87162,
+   "sha256": "35d7e699eb41dc32a318558a9502692cde2631b9f41b6d3b44b4c443c12cb1a6"
+  },
+  {
+   "path": "BAJAJ/ANNUAL REPORTS/bajaj-AR-2023-24.pdf",
+   "bytes": 18641008,
+   "sha256": "a96825481f588eb0bbd8920429ef445074f36b89069676b000493918aec1dbef"
+  },
+  {
+   "path": "BAJAJ/ANNUAL REPORTS/bajaj-AR-2024-25.pdf",
+   "bytes": 9121154,
+   "sha256": "fc17d731a356602307beaf2195f031f288876f81d85af6bfc1c4799334e38085"
+  },
+  {
+   "path": "BAJAJ/ANNUAL REPORTS/bajaj-AR-2025-26.pdf",
+   "bytes": 21845118,
+   "sha256": "b1982dddf1312c21e6c843b90d92b73e5a2e5a1c6e1f9cc1720a0ed135f96794"
+  },
+  {
+   "path": "BAJAJ/CREDIT RATING REPORTS/CARE/FY23-24/1ST HALF/BAJAJ RATING.pdf",
+   "bytes": 25330,
+   "sha256": "a4a87cb01942b6556597e9b9727a9c822850934274e85206a49495e4d0fb961e"
+  },
+  {
+   "path": "BAJAJ/CREDIT RATING REPORTS/CARE/FY23-24/2ND HALF/BAJAJ RATING1.pdf",
+   "bytes": 25330,
+   "sha256": "a4a87cb01942b6556597e9b9727a9c822850934274e85206a49495e4d0fb961e"
+  },
+  {
+   "path": "BAJAJ/CREDIT RATING REPORTS/CARE/FY24-25/1ST HALF/BAJAJ RATING.pdf",
+   "bytes": 25330,
+   "sha256": "a4a87cb01942b6556597e9b9727a9c822850934274e85206a49495e4d0fb961e"
+  },
+  {
+   "path": "BAJAJ/CREDIT RATING REPORTS/CARE/FY25-26/1ST HALF/BAJAJ RATING.pdf",
+   "bytes": 25330,
+   "sha256": "a4a87cb01942b6556597e9b9727a9c822850934274e85206a49495e4d0fb961e"
+  },
+  {
+   "path": "BAJAJ/CREDIT RATING REPORTS/CARE/FY25-26/2ND HALF/BAJAJ RATING.pdf",
+   "bytes": 25330,
+   "sha256": "a4a87cb01942b6556597e9b9727a9c822850934274e85206a49495e4d0fb961e"
+  },
+  {
+   "path": "BAJAJ/CREDIT RATING REPORTS/CRISIL/FY23-24/Credit Bulletin DEC23.pdf",
+   "bytes": 225413,
+   "sha256": "6f5b18e07af480bd0351fa64bdb3b742edfac5c2985240467547c3d9516f77f2"
+  },
+  {
+   "path": "BAJAJ/CREDIT RATING REPORTS/CRISIL/FY23-24/Credit Bulletin JULY23.pdf",
+   "bytes": 232228,
+   "sha256": "53aee73cd6edab94f00d6ebe0e969f2407ea115caacb9b7cb3f4a786b1b7129a"
+  },
+  {
+   "path": "BAJAJ/CREDIT RATING REPORTS/CRISIL/FY23-24/Rating Rationale APR23.pdf",
+   "bytes": 303139,
+   "sha256": "8be63085bb5b0b84c0e425f314d5b7706d6251d231bd20708dfa14bc7956469a"
+  },
+  {
+   "path": "BAJAJ/CREDIT RATING REPORTS/CRISIL/FY23-24/Rating Rationale MAR24.pdf",
+   "bytes": 1108328,
+   "sha256": "41f406622e23150c401381915e32a941b9b62fecb8a5d112c5baa87223b5bd6d"
+  },
+  {
+   "path": "BAJAJ/CREDIT RATING REPORTS/CRISIL/FY23-24/Rating Rationale MAY23.pdf",
+   "bytes": 915307,
+   "sha256": "c5191eaa4f4b58788c799f47acb41b3232043725377b2d89328479a7bae5925a"
+  },
+  {
+   "path": "BAJAJ/CREDIT RATING REPORTS/CRISIL/FY23-24/Rating Rationale NOV23.pdf",
+   "bytes": 997117,
+   "sha256": "97d9afe0935a3bc55ea64a1a48c90ebb1bd66757826b32411a557c7575561f29"
+  },
+  {
+   "path": "BAJAJ/CREDIT RATING REPORTS/CRISIL/FY23-24/Rating Rationale OCT23.pdf",
+   "bytes": 996476,
+   "sha256": "38b6d9fc074410cd8d5891853851be74fb9229608f6fb0a5359ec3d9d66f04ed"
+  },
+  {
+   "path": "BAJAJ/CREDIT RATING REPORTS/CRISIL/FY23-24/Rating Rationale SEP23.pdf",
+   "bytes": 1003016,
+   "sha256": "6b4c944c9ed2b585afae31585aafb26b6ebc403824424ac0b8b0835d2802f7c1"
+  },
+  {
+   "path": "BAJAJ/CREDIT RATING REPORTS/CRISIL/FY24-25/Archived Rating RationalesAPR 24.pdf",
+   "bytes": 835460,
+   "sha256": "c9940f4e970805358b0ef276d07d5f68fb1209673a666e795f687958bd8b3c1a"
+  },
+  {
+   "path": "BAJAJ/CREDIT RATING REPORTS/CRISIL/FY24-25/Credit Bulletin AUG 24.pdf",
+   "bytes": 209951,
+   "sha256": "0ee5890da0b645a27c4f9267cba5b53cacb227d5d39769c19c9f7ce183d2a53e"
+  },
+  {
+   "path": "BAJAJ/CREDIT RATING REPORTS/CRISIL/FY24-25/Credit Bulletin JAN25.pdf",
+   "bytes": 214144,
+   "sha256": "42ee002edc8d12cb3263795790de271fd6ab0debe178f3012431c8367e79ee47"
+  },
+  {
+   "path": "BAJAJ/CREDIT RATING REPORTS/CRISIL/FY24-25/Credit Bulletin MAR 25.pdf",
+   "bytes": 199477,
+   "sha256": "a703ff4bc9dcd44e6f60f75477df869c190a8b6b1c99467f9cbe8f5a41b7ee17"
+  },
+  {
+   "path": "BAJAJ/CREDIT RATING REPORTS/CRISIL/FY24-25/Rating Rationale MAY24.pdf",
+   "bytes": 1080801,
+   "sha256": "7e318633dde0ab49a5688b46ea20c37ef18c5fa1e449ced8d329eae1dad983f0"
+  },
+  {
+   "path": "BAJAJ/CREDIT RATING REPORTS/CRISIL/FY24-25/Rating Rationale OCT 24.pdf",
+   "bytes": 1040926,
+   "sha256": "d99231daabab14455f334345875699591d1db2cb60a0752a9a8362c27999249e"
+  },
+  {
+   "path": "BAJAJ/CREDIT RATING REPORTS/CRISIL/FY25-26/Credit Bulletin JAN26.pdf",
+   "bytes": 205063,
+   "sha256": "24fa2ae90bd5a79697026436256792b23e23a01f261a283efe673fb595dfce81"
+  },
+  {
+   "path": "BAJAJ/CREDIT RATING REPORTS/CRISIL/FY25-26/Credit Bulletin MAY25.pdf",
+   "bytes": 200448,
+   "sha256": "6dca0f803e789e3defb00369488bb0047f74bfd01a7ceb06ba26aa8ae34e9bf5"
+  },
+  {
+   "path": "BAJAJ/CREDIT RATING REPORTS/CRISIL/FY25-26/Credit Bulletin NOV25.pdf",
+   "bytes": 203331,
+   "sha256": "a55e287374a454a5d335854d044b184cdd2cb68d6b60517e2cad023381e53fdc"
+  },
+  {
+   "path": "BAJAJ/CREDIT RATING REPORTS/CRISIL/FY25-26/Credit Bulletin SEP25.pdf",
+   "bytes": 202899,
+   "sha256": "2938a4651df2b0a5bc96e0bff62a307f58b2e7ea9f0dd91ca2477ddf773ebb0c"
+  },
+  {
+   "path": "BAJAJ/CREDIT RATING REPORTS/CRISIL/FY25-26/Rating Rationale JUN25.pdf",
+   "bytes": 1079021,
+   "sha256": "4d0db150384e7c0badcbc9aeffcb6a7e362f6dd5494eae45a3bf8957e0ed1bd1"
+  },
+  {
+   "path": "BAJAJ/CREDIT RATING REPORTS/CRISIL/FY25-26/Rating Rationale MAR26.pdf",
+   "bytes": 1160497,
+   "sha256": "1a04755d8cc2eef7d5eb62df078771d876ef9eb461753e541250ca049a6e1580"
+  },
+  {
+   "path": "BAJAJ/CREDIT RATING REPORTS/CRISIL/FY25-26/Rating Rationale OCT25.pdf",
+   "bytes": 1054891,
+   "sha256": "b90a38d4aa5f51b7bb822cb9e23745860bf5f20c71b96ce774538dab05876ebf"
+  },
+  {
+   "path": "BAJAJ/CREDIT RATING REPORTS/CRISIL/FY25-26/Rating RationaleAPR 25.pdf",
+   "bytes": 1050495,
+   "sha256": "a74cae73c8a38ca5cf5892ba931c705c3ec26c63ccd687e40acc2fb9e24f2dcd"
+  },
+  {
+   "path": "BAJAJ/FINANCIAL REPORT/ALM STATEMENT/FY23-24/1ST HALF/ALM Statement as on 30 September 2023.pdf",
+   "bytes": 1331954,
+   "sha256": "85048840ed5726ba6347ffd7bf71cd32604ce158514296ae7cc54ca7d86a7cd3"
+  },
+  {
+   "path": "BAJAJ/FINANCIAL REPORT/ALM STATEMENT/FY23-24/2ND HALF/ALM Statement as on 31 March 2024.pdf",
+   "bytes": 1335175,
+   "sha256": "016c29a19fd846d1ea1ff26cbe197b84ff49359603739174333377cf86200263"
+  },
+  {
+   "path": "BAJAJ/FINANCIAL REPORT/ALM STATEMENT/FY24-25/1ST HALF/ALM Statement as on 30 September 2024.pdf",
+   "bytes": 1299598,
+   "sha256": "d16db351b5101efd20fdcf164b145a8958fb72d6ac286d9996293678afd76f52"
+  },
+  {
+   "path": "BAJAJ/FINANCIAL REPORT/ALM STATEMENT/FY24-25/2ND HALF/ALM Statement as on 31 March 2025.pdf",
+   "bytes": 1246639,
+   "sha256": "c65c8beeecaeb7936dcdfbe95bd98c5472a31aa98e2ea6744eda61e0cec2efb9"
+  },
+  {
+   "path": "BAJAJ/FINANCIAL REPORT/ALM STATEMENT/FY25-26/1ST HALF/ALM Statement as on 30 September 2025.pdf",
+   "bytes": 1311927,
+   "sha256": "e3f4e49da2cace5323c0c612c9dc940e5325f620a0140292630e82b3fbd1005a"
+  },
+  {
+   "path": "BAJAJ/FINANCIAL REPORT/ALM STATEMENT/FY25-26/2ND HALF/ALM Statement as on 31 March 2026.pdf",
+   "bytes": 549664,
+   "sha256": "f619e2f11d088e0074e72a990e66d5e1790ae7fa79ace7dc52f4af58387be11e"
+  },
+  {
+   "path": "BAJAJ/FINANCIAL REPORT/FINANCIAL RESULTS/FY23-24/Q1/Bajaj Finance Extract of Q1 Unaudited Financials.pdf",
+   "bytes": 229989,
+   "sha256": "2bbe9e84ca47aefb3514efec2a3b5070c6aba106c5ea0fba61c2319031ec3e4f"
+  },
+  {
+   "path": "BAJAJ/FINANCIAL REPORT/FINANCIAL RESULTS/FY23-24/Q1/Bajaj Finance Q1 Unaudited Financials.pdf",
+   "bytes": 1261020,
+   "sha256": "1625d3bab20f5e36012fbb05fce10c416effc6bef60bcea629c68f2a6a01ccf0"
+  },
+  {
+   "path": "BAJAJ/FINANCIAL REPORT/FINANCIAL RESULTS/FY23-24/Q2/Bajaj Finance Extract of Q2 Unaudited Financials.pdf",
+   "bytes": 629856,
+   "sha256": "75ffb87fc7f7421dded4881f45f3a394afee45c9f198c5525cd5f7578e4e55b5"
+  },
+  {
+   "path": "BAJAJ/FINANCIAL REPORT/FINANCIAL RESULTS/FY23-24/Q2/Bajaj Finance Q2 Unaudited Financials.pdf",
+   "bytes": 6295305,
+   "sha256": "ee0f5f4d6b4019cac1ce197c23c49ca915ec33487ed6cd388966c9c0853a522a"
+  },
+  {
+   "path": "BAJAJ/FINANCIAL REPORT/FINANCIAL RESULTS/FY23-24/Q3/Bajaj Finance - Q3 Unaudited Financials.pdf",
+   "bytes": 6074291,
+   "sha256": "1fe535f12e39e31cddcde8ec38498561072f1d4af900c01887d25a95a10e89d1"
+  },
+  {
+   "path": "BAJAJ/FINANCIAL REPORT/FINANCIAL RESULTS/FY23-24/Q3/Bajaj Finance Extract of Q3 Unaudited Financials.pdf",
+   "bytes": 632887,
+   "sha256": "aab24ace30e4afddd446acdae0c09a918ab29f7a0165818b42188c2e2620ffe6"
+  },
+  {
+   "path": "BAJAJ/FINANCIAL REPORT/FINANCIAL RESULTS/FY23-24/Q4/Bajaj Finance Extract of Q4 Audited Financials.pdf",
+   "bytes": 680904,
+   "sha256": "12154763588a0efcde4120a0c10b77d043d04fd97d50fe8f05672f2c1b1f3973"
+  },
+  {
+   "path": "BAJAJ/FINANCIAL REPORT/FINANCIAL RESULTS/FY23-24/Q4/Bajaj Finance- Q4 Audited Financials.pdf",
+   "bytes": 13818057,
+   "sha256": "94a43395f7d14c3c65df5eb313ae858ccabf71dd488a83e45f1b0d40cc8e8753"
+  },
+  {
+   "path": "BAJAJ/FINANCIAL REPORT/FINANCIAL RESULTS/FY24-25/Q1/Bajaj Finance Extract of Q1 Unaudited Financials.pdf",
+   "bytes": 361454,
+   "sha256": "43ca11f5866bb4f520f93396992e19ef3d8048356533fecf04632566c60d7079"
+  },
+  {
+   "path": "BAJAJ/FINANCIAL REPORT/FINANCIAL RESULTS/FY24-25/Q1/Bajaj Finance Q1 Unaudited Financials.pdf",
+   "bytes": 2092066,
+   "sha256": "2030c8551acc4ca80f6e4bd17f0262147a20843eb7f00177957b98098c26781d"
+  },
+  {
+   "path": "BAJAJ/FINANCIAL REPORT/FINANCIAL RESULTS/FY24-25/Q2/Bajaj Finance Extract Of Q2 Unaudited Financials.pdf",
+   "bytes": 537972,
+   "sha256": "89c60c64652406ad35ed66827cfa535f416151744fadb2e3193db1bef95ad68f"
+  },
+  {
+   "path": "BAJAJ/FINANCIAL REPORT/FINANCIAL RESULTS/FY24-25/Q2/Bajaj Finance Q2 Unaudited Financials.pdf",
+   "bytes": 7087235,
+   "sha256": "3fb44f9f52711fb2d9e95b014b57ee5c7ce1d8bbdb391a1e3d426f687ee3c23b"
+  },
+  {
+   "path": "BAJAJ/FINANCIAL REPORT/FINANCIAL RESULTS/FY24-25/Q3/Bajaj Finance Extract Of Q3 Unaudited Financials.pdf",
+   "bytes": 283622,
+   "sha256": "deb2c81f15b9fb842c54ba53008c60fe806dd2202b8cafe74cacd3c83a7d95f4"
+  },
+  {
+   "path": "BAJAJ/FINANCIAL REPORT/FINANCIAL RESULTS/FY24-25/Q3/Bajaj Finance Q3 Unaudited Financials.pdf",
+   "bytes": 1760946,
+   "sha256": "c9cdfb95e058a76c02bfb2a9314b8ef77d84935f82ae15f0cc9dc2e11f15351d"
+  },
+  {
+   "path": "BAJAJ/FINANCIAL REPORT/FINANCIAL RESULTS/FY24-25/Q4/Bajaj Finance - Q4 Audited Financials.pdf",
+   "bytes": 11815381,
+   "sha256": "d0e548ec4f0088a969a55ce265b0f88980f28690deae99003bedb2780e23a6a3"
+  },
+  {
+   "path": "BAJAJ/FINANCIAL REPORT/FINANCIAL RESULTS/FY24-25/Q4/Bajaj Finance Extract Of Q4 Audited Financials.pdf",
+   "bytes": 482592,
+   "sha256": "e64f31aab4871af4b047985d0754f2a6f9fcf3a61961297dd65c066bb433f1c3"
+  },
+  {
+   "path": "BAJAJ/FINANCIAL REPORT/FINANCIAL RESULTS/FY25-26/Q1/Bajaj Finance Extract of Q1 Unaudited Financials.pdf",
+   "bytes": 315949,
+   "sha256": "0fc599d37c335d1b754773f27288fb8b7ad710901d51ad0135d2222777b9918f"
+  },
+  {
+   "path": "BAJAJ/FINANCIAL REPORT/FINANCIAL RESULTS/FY25-26/Q1/Bajaj Finance Q1 Unaudited Financials.pdf",
+   "bytes": 2109740,
+   "sha256": "8f9ecfce28e3c6eae332925fdf10eff2876363f7b0e0092eb9c3286d336fe0be"
+  },
+  {
+   "path": "BAJAJ/FINANCIAL REPORT/FINANCIAL RESULTS/FY25-26/Q2/Bajaj Finance Extract of Q2 Unaudited Financials.pdf",
+   "bytes": 91942,
+   "sha256": "0164f50fc4da4c21e5a7c4163fe58f2ce2db5e2807508594d6fc34146bac1444"
+  },
+  {
+   "path": "BAJAJ/FINANCIAL REPORT/FINANCIAL RESULTS/FY25-26/Q2/Bajaj Finance Q2 Unaudited Financials.pdf",
+   "bytes": 7014172,
+   "sha256": "75795ab4ee2cc175518a112adff1894b661f1c6fec06a05c8fd722bc14a9cda7"
+  },
+  {
+   "path": "BAJAJ/FINANCIAL REPORT/FINANCIAL RESULTS/FY25-26/Q3/Bajaj Finance Extract of Q3 Unaudited Financials.pdf",
+   "bytes": 606730,
+   "sha256": "39e7eb0379e306940d14ee62c1a5f21b8ca507acabcefe51586e7189f69e5f66"
+  },
+  {
+   "path": "BAJAJ/FINANCIAL REPORT/FINANCIAL RESULTS/FY25-26/Q3/Bajaj Finance Q3 Unaudited Financials.pdf",
+   "bytes": 4310847,
+   "sha256": "b4b85e3ba2803b1ed45f72c87ab886ecbaf60c797ef2293bb584781f8527cb05"
+  },
+  {
+   "path": "BAJAJ/FINANCIAL REPORT/FINANCIAL RESULTS/FY25-26/Q4/Bajaj Finance Extract of Q4 Audited Financials.pdf",
+   "bytes": 639735,
+   "sha256": "569479faae422b3aca07ce12ba3ca7830c3251e82293f80ef9fb192d51494705"
+  },
+  {
+   "path": "BAJAJ/FINANCIAL REPORT/FINANCIAL RESULTS/FY25-26/Q4/Bajaj Finance Q4 Audited Financials.pdf",
+   "bytes": 8271799,
+   "sha256": "a67321606cd50ec373151da6072af83068e2cf3dbf8ff3c942a81889769a3af9"
+  },
+  {
+   "path": "BAJAJ/FINANCIAL REPORT/NOTICES/FY23-24/Q1/Q1 Board Meeting Notice.pdf",
+   "bytes": 201780,
+   "sha256": "053721cb02f9f3ed120fd63b0e2323c3d0e7357ff8e514d777c194aac348a0dd"
+  },
+  {
+   "path": "BAJAJ/FINANCIAL REPORT/NOTICES/FY23-24/Q2/Q2 Board Meeting Notice.pdf",
+   "bytes": 208361,
+   "sha256": "2c8286cf647b4e8aed38ffe547c420775ccecd337dd99419fef9aa1c5784a86b"
+  },
+  {
+   "path": "BAJAJ/FINANCIAL REPORT/NOTICES/FY23-24/Q3/Q3 Board Meeting Notice - Borrowing.pdf",
+   "bytes": 1390506,
+   "sha256": "60ce89a65596e0ac2881e0b9b49a34f78ab691aa3875b05cb398eb61768e3ca9"
+  },
+  {
+   "path": "BAJAJ/FINANCIAL REPORT/NOTICES/FY23-24/Q3/Q3 Board Meeting Notice.pdf",
+   "bytes": 181721,
+   "sha256": "101fc8e2984a1b8254c05a978ae3fac831d361fe061d6744640e501b7d41da95"
+  },
+  {
+   "path": "BAJAJ/FINANCIAL REPORT/NOTICES/FY23-24/Q4/Q4 Board Meeting Notice.pdf",
+   "bytes": 209176,
+   "sha256": "b8d0205b4bc4e9dc71ecf440867c3a933f69c237556713f1c7a042206ba77af8"
+  },
+  {
+   "path": "BAJAJ/FINANCIAL REPORT/NOTICES/FY24-25/Q1/Q1 Board Meeting notice.pdf",
+   "bytes": 180963,
+   "sha256": "2773cd2266ceca5778c879f44f47221e146713a0b9dac1f204d08264446560ce"
+  },
+  {
+   "path": "BAJAJ/FINANCIAL REPORT/NOTICES/FY24-25/Q2/Q2 Board Meeting notice.pdf",
+   "bytes": 210862,
+   "sha256": "c487c7f037b92908ab4dc84b1fcc36607e64eb44726d3ae4cf82ac423057eaca"
+  },
+  {
+   "path": "BAJAJ/FINANCIAL REPORT/NOTICES/FY24-25/Q3/Q3 Board Meeting Notice.pdf",
+   "bytes": 181342,
+   "sha256": "021d423e322dc2e549099eb91eccafb781f6e5b1bd1217245573cd79f2e61167"
+  },
+  {
+   "path": "BAJAJ/FINANCIAL REPORT/NOTICES/FY24-25/Q4/Q4 Board Meeting Notice - Further Intimation.pdf",
+   "bytes": 182600,
+   "sha256": "d1c5dba11c8bfed6b7d674f7ac1531e799b248e6d4310f713f0a09b9d9678579"
+  },
+  {
+   "path": "BAJAJ/FINANCIAL REPORT/NOTICES/FY24-25/Q4/Q4 Board Meeting Notice.pdf",
+   "bytes": 182579,
+   "sha256": "ed67e444f78c6aed1afb9de2804991a4a2430c47fa50a7a4f695cf41b7d6528a"
+  },
+  {
+   "path": "BAJAJ/FINANCIAL REPORT/NOTICES/FY25-26/Q1/Q1 Board Meeting Notice.pdf",
+   "bytes": 210920,
+   "sha256": "b989aa59c8d0cae1a8df15a3bcde50dd4873e7093bcf9ed0bfb6615c167ea177"
+  },
+  {
+   "path": "BAJAJ/FINANCIAL REPORT/NOTICES/FY25-26/Q2/Q2 Board Meeting Notice.pdf",
+   "bytes": 164279,
+   "sha256": "6205e0da1a048684fa2cbca64887e8d62b7f3c75f3a62cbeda03e4002996f7b4"
+  },
+  {
+   "path": "BAJAJ/FINANCIAL REPORT/NOTICES/FY25-26/Q3/Q3 Board Meeting Notice.pdf",
+   "bytes": 172795,
+   "sha256": "a5da9bdf5cfa1f51e962e6ce3bf6713f6e7a29906f5ddf7067cfc7bbf382977d"
+  },
+  {
+   "path": "BAJAJ/FINANCIAL REPORT/NOTICES/FY25-26/Q4/Q4 Board Meeting Notice - Borrowing.pdf",
+   "bytes": 235712,
+   "sha256": "403e5dcc43d2be40ca6db18915bd9974ba396cf919449843b6273d938cd20506"
+  },
+  {
+   "path": "BAJAJ/FINANCIAL REPORT/NOTICES/FY25-26/Q4/Q4 Board Meeting notice.pdf",
+   "bytes": 241625,
+   "sha256": "dc3f20ccfcb76a5f5885e05c3bd2ce35164d63c2b2d6e57d9e2f1ad076c42d3d"
+  },
+  {
+   "path": "BAJAJ/FINANCIAL REPORT/PUBLIC DISCLOSURE/FY23-24/Q1/Public Disclosure on Liquidity Risk 30 June 2023.pdf",
+   "bytes": 329141,
+   "sha256": "3338c52fe5ef85295248983fb1e62df7b63029fa46188fa06d6238ce90f342ec"
+  },
+  {
+   "path": "BAJAJ/FINANCIAL REPORT/PUBLIC DISCLOSURE/FY23-24/Q2/Public Disclosure on Liquidity Risk 30 September 2023.pdf",
+   "bytes": 3146247,
+   "sha256": "4b34d3b09b930ba5e7b681de07adb2681ec48feb9a769c94504c3ed15e31661f"
+  },
+  {
+   "path": "BAJAJ/FINANCIAL REPORT/PUBLIC DISCLOSURE/FY23-24/Q3/Public Disclosure on Liquidity Risk 31 December 2023.pdf",
+   "bytes": 2534028,
+   "sha256": "1915b0b2a38ab690a92173f8c28fbcd8abdc34d6a2cbb4430da090f4b3fea005"
+  },
+  {
+   "path": "BAJAJ/FINANCIAL REPORT/PUBLIC DISCLOSURE/FY23-24/Q4/Public Disclosure on Liquidity Risk 31 March 2024.pdf",
+   "bytes": 2217121,
+   "sha256": "e4ff3f827a9a28aeb8bf95d310c8380ffa5e4448000b83b2c5b904210e7b419e"
+  },
+  {
+   "path": "BAJAJ/FINANCIAL REPORT/PUBLIC DISCLOSURE/FY24-25/Q1/Public disclosure on Liquidity Risk 30 June 2024.pdf",
+   "bytes": 4534707,
+   "sha256": "6fb335983c531426b2052760f5cefe92de12db32a6b87facbad385614f205b1e"
+  },
+  {
+   "path": "BAJAJ/FINANCIAL REPORT/PUBLIC DISCLOSURE/FY24-25/Q2/Public Disclosure on Liquidity Risk 30 September 2024.pdf",
+   "bytes": 4655067,
+   "sha256": "157d69c895c593ccfc908f4a5598139b7f5da3d3eb83379f596e15db72857004"
+  },
+  {
+   "path": "BAJAJ/FINANCIAL REPORT/PUBLIC DISCLOSURE/FY24-25/Q3/Public Disclosure on Liquidity Risk 31 March 2025.pdf",
+   "bytes": 7217539,
+   "sha256": "bc916e0e1af03f6f39eb124f09611479ba5eecd67253280afeeac54d9e935706"
+  },
+  {
+   "path": "BAJAJ/FINANCIAL REPORT/PUBLIC DISCLOSURE/FY24-25/Q4/Public Disclosure on Liquidity Risk 31 December 2024.pdf",
+   "bytes": 7031025,
+   "sha256": "659fef0ccbef909e1a609605efc3f2bef7d68399979dd02c191fd4493c69e7ff"
+  },
+  {
+   "path": "BAJAJ/FINANCIAL REPORT/PUBLIC DISCLOSURE/FY25-26/Q1/Public Disclosure on Liquidity Risk 30 June 2025.pdf",
+   "bytes": 7214907,
+   "sha256": "4d13a9948aec8da3f764cc1a17bbb0e5ce53cf816ec799bdc65f21f92765541c"
+  },
+  {
+   "path": "BAJAJ/FINANCIAL REPORT/PUBLIC DISCLOSURE/FY25-26/Q2/Public Disclosure on Liquidity Risk 30 September 2025.pdf",
+   "bytes": 1946859,
+   "sha256": "5e0a6737db34c4a397cf0e62dcf5a0932291c3e007f706f2f472e434b47caa58"
+  },
+  {
+   "path": "BAJAJ/FINANCIAL REPORT/PUBLIC DISCLOSURE/FY25-26/Q3/Public Disclosure on Liquidity Risk 31 December 2025.pdf",
+   "bytes": 1989759,
+   "sha256": "3c561ae2af8a20e007d7773c829743f3f6003394e6f9dc2372132af6de4f59d5"
+  },
+  {
+   "path": "BAJAJ/FINANCIAL REPORT/PUBLIC DISCLOSURE/FY25-26/Q4/Public Disclosure on Liquidity Risk 31 March 2026.pdf",
+   "bytes": 2679321,
+   "sha256": "1ef2c29c3a0522d2938bca50f899b664c65d5f51ce178933bc08ec2410934e58"
+  },
+  {
+   "path": "BAJAJ/FINANCIAL REPORT/RPT DSCLOSURE/FY23-24/1st HALF/Disclosure of Related Party Transaction for the Half Year Ended 30 Sept 2023.pdf",
+   "bytes": 5133773,
+   "sha256": "04f5712880fc8e956659811b1ad012b75d5d7a01ff5393d46db0faa0f9677138"
+  },
+  {
+   "path": "BAJAJ/FINANCIAL REPORT/RPT DSCLOSURE/FY23-24/2ND HALF/Disclosure On Related Party Transaction For Half Year Ended 31 March 2024.pdf",
+   "bytes": 209891,
+   "sha256": "8c1ec18e564a3b7178bb07770519ef1392725d6fb168dc68df929f6ec4c7dceb"
+  },
+  {
+   "path": "BAJAJ/FINANCIAL REPORT/RPT DSCLOSURE/FY24-25/1st HALF/Disclosure of Related Party Transaction for the Half Year Ended 30 Sept 2024..pdf",
+   "bytes": 250901,
+   "sha256": "02815f764f0e1c52945e7942cab664a4c8d97a83439668f1b4bbadeed4297bfa"
+  },
+  {
+   "path": "BAJAJ/FINANCIAL REPORT/RPT DSCLOSURE/FY24-25/2ND HALF/Disclosure of Related Party Transaction for the Half Year Ended 31 March 2025.pdf",
+   "bytes": 295305,
+   "sha256": "b0c91172a59e48602eb573f4b0174c7a1d3df0682b92884f4bbf91cd16bd4e28"
+  },
+  {
+   "path": "BAJAJ/FINANCIAL REPORT/RPT DSCLOSURE/FY25-26/1st HALF/Disclosure of Related party Transaction for the Half Year ended 30 Sep 2025.pdf",
+   "bytes": 309868,
+   "sha256": "55b575bcdec6cbbe2e1be4e1d0dde9111f4b9de37befeb0414d3eb39293ddd1a"
+  },
+  {
+   "path": "BAJAJ/FINANCIAL REPORT/RPT DSCLOSURE/FY25-26/2ND HALF/Disclosure of Related Party Transaction for the Half Year Ended 31 March 2026.pdf",
+   "bytes": 10282650,
+   "sha256": "ea5bafdd21d299a0b1bd03eb0761169e6d8495ea73c58344e7ad5b00c5789b59"
+  },
+  {
+   "path": "BAJAJ/Financial_and_Business_Metrics/FY23-24/Q1/Bajaj Finance Q1 International Investor Presentation.pdf",
+   "bytes": 1075388,
+   "sha256": "beb2d892afc83f006841e196a84ebc8c717406109de50af7d0e2fd0432730cf3"
+  },
+  {
+   "path": "BAJAJ/Financial_and_Business_Metrics/FY23-24/Q1/Bajaj Finance Q1 Investor Presentation.pdf",
+   "bytes": 1102854,
+   "sha256": "246ba4d7fdec01b49785b3b467434c5fe7b86a076616912d23f96cb80da69f5c"
+  },
+  {
+   "path": "BAJAJ/Financial_and_Business_Metrics/FY23-24/Q2/Bajaj Finance Q2 International Investor Presentation.pdf",
+   "bytes": 850089,
+   "sha256": "f8a937e56cb141c229bb66b83c36329a33358cb5260623603a46200a87b2c720"
+  },
+  {
+   "path": "BAJAJ/Financial_and_Business_Metrics/FY23-24/Q2/Bajaj Finance Q2 Investor Presentation.pdf",
+   "bytes": 873007,
+   "sha256": "e2560264d2c48d10359d534d74956dc8e65c780bcfae0629be139cc3e7c14dec"
+  },
+  {
+   "path": "BAJAJ/Financial_and_Business_Metrics/FY23-24/Q3/Bajaj Finance Q3 International Investor Presentation.pdf",
+   "bytes": 1018219,
+   "sha256": "322ae921590c07b035734a6e5665939aa2a74e8fac64e27462be419e468ad8d7"
+  },
+  {
+   "path": "BAJAJ/Financial_and_Business_Metrics/FY23-24/Q3/Bajaj Finance Q3 Investor Presentation.pdf",
+   "bytes": 1062616,
+   "sha256": "aca45396f5b7f97c6c82777b4698df8220ae3fcc7bce9a67583b0360f8ab2571"
+  },
+  {
+   "path": "BAJAJ/Financial_and_Business_Metrics/FY23-24/Q4/Bajaj Finance Q4 International Investor Presentation.pdf",
+   "bytes": 979451,
+   "sha256": "8e0c075340aa72d10d459f4516aa07f402c19c60fc0a192603b338275d3bcc27"
+  },
+  {
+   "path": "BAJAJ/Financial_and_Business_Metrics/FY23-24/Q4/Bajaj Finance Q4 Investor Presentation.pdf",
+   "bytes": 1003021,
+   "sha256": "c39b3f02940c6c4a2001bf021466db637399986308d6a0ce922e865d7ac5aafa"
+  },
+  {
+   "path": "BAJAJ/Financial_and_Business_Metrics/FY24-25/Q1/Bajaj Finance Q1 FY25 International Investor Presentation.pdf",
+   "bytes": 1038785,
+   "sha256": "47bf687f05acd560eca30e66a7f8dcb25069d1cc389a621042ec9b4565c27c70"
+  },
+  {
+   "path": "BAJAJ/Financial_and_Business_Metrics/FY24-25/Q1/Bajaj Finance Q1 FY25 Investor Presentation.pdf",
+   "bytes": 1060792,
+   "sha256": "38a0da9b93bd5fcf306aad7248992874a6160ed7258aa308523b7ffc5f7a73d6"
+  },
+  {
+   "path": "BAJAJ/Financial_and_Business_Metrics/FY24-25/Q2/Bajaj Finance Q2 FY25 International Investor Presentation.pdf",
+   "bytes": 930803,
+   "sha256": "24e4a49725cc0ce06dd82bc317be89b13e5c90a4d06a6a54c789af4737d1062a"
+  },
+  {
+   "path": "BAJAJ/Financial_and_Business_Metrics/FY24-25/Q2/Bajaj Finance Q2 FY25 Investor Presentation.pdf",
+   "bytes": 951875,
+   "sha256": "631f39b2994040bd42f1f08e79a02698121204ab27ccb8790427149882cfd1e7"
+  },
+  {
+   "path": "BAJAJ/Financial_and_Business_Metrics/FY24-25/Q3/Bajaj Finance Q3 FY25 International Investor Presentation.pdf",
+   "bytes": 1207068,
+   "sha256": "a7d3e5e832b93bb7c442d0e65733ce325fd5907db59c79d96203fb94a977c845"
+  },
+  {
+   "path": "BAJAJ/Financial_and_Business_Metrics/FY24-25/Q3/Bajaj Finance Q3 FY25 Investor Presentation.pdf",
+   "bytes": 1230592,
+   "sha256": "d9efa0e63927b4cfb9aa3364ce93389a50563e566c54485b9467f73a5e896ef4"
+  },
+  {
+   "path": "BAJAJ/Financial_and_Business_Metrics/FY24-25/Q4/Bajaj Finance Q4 FY25 International Investor Presentation.pdf",
+   "bytes": 1269885,
+   "sha256": "7c291cb67146c113d635c491aa918ba08ac2e45771591dc80f74a8869f2f27bb"
+  },
+  {
+   "path": "BAJAJ/Financial_and_Business_Metrics/FY24-25/Q4/Bajaj Finance Q4 FY25 Investor Presentation.pdf",
+   "bytes": 1239707,
+   "sha256": "e9f34f1e1bdd7d7bde03ce7fcf84b236bff873df9dec9f9aa80d2f4ba87cf2b9"
+  },
+  {
+   "path": "BAJAJ/Financial_and_Business_Metrics/FY25-26/Q1/Bajaj Finance Q1 FY26 International Investor Presentation.pdf",
+   "bytes": 1171388,
+   "sha256": "d041b95eeeaf0603bb9beab155484377c121a3d15c65d206c9f670482a01c164"
+  },
+  {
+   "path": "BAJAJ/Financial_and_Business_Metrics/FY25-26/Q1/Bajaj Finance Q1 FY26 Investor Presentation.pdf",
+   "bytes": 1190873,
+   "sha256": "344dce6de09fbebc5990f7a6f1bc824821b0cc2aed11576cd8ed37e5fe21b0b7"
+  },
+  {
+   "path": "BAJAJ/Financial_and_Business_Metrics/FY25-26/Q2/Bajaj Finance Q2 FY26 International Investor Presentation.pdf",
+   "bytes": 1237341,
+   "sha256": "ed7919c6410b5016dc414447f55248f8beea411db0b201db0714d6de72e4e9ec"
+  },
+  {
+   "path": "BAJAJ/Financial_and_Business_Metrics/FY25-26/Q2/Bajaj Finance Q2 FY26 Investor Presentation.pdf",
+   "bytes": 1257795,
+   "sha256": "71af1adc91900dcab3afa9ffc6795d8beb8b0567a7563869cca6a41cfd6f4d4f"
+  },
+  {
+   "path": "BAJAJ/Financial_and_Business_Metrics/FY25-26/Q3/Bajaj Finance Q3 FY26 International Investor Presentation.pdf",
+   "bytes": 4515019,
+   "sha256": "0ebf6aafb143de4fcba693c6cdf533fd7196e31d64d303846d4fa140ebcf2ea9"
+  },
+  {
+   "path": "BAJAJ/Financial_and_Business_Metrics/FY25-26/Q3/Bajaj Finance Q3 FY26 Investor Presentation.pdf",
+   "bytes": 4427002,
+   "sha256": "fa0f148b2aae9bb747f10dc998b0dc2c7e8f2af3bf8180dac49efcbb03cd8665"
+  },
+  {
+   "path": "BAJAJ/Financial_and_Business_Metrics/FY25-26/Q4/Bajaj Finance Q4 FY26 International Investor Presentation.pdf",
+   "bytes": 1384440,
+   "sha256": "91f4097775a34205029da3e660394e8319f21cd6e504669eaf73ada821843b30"
+  },
+  {
+   "path": "BAJAJ/Financial_and_Business_Metrics/FY25-26/Q4/Bajaj Finance Q4 FY26 Investor Presentation.pdf",
+   "bytes": 1388847,
+   "sha256": "199721a62a2caccd151966bc9f263e9c4bf35f95599aaa728caef27904b22bfb"
+  },
+  {
+   "path": "BAJAJ/INVESTOR PRESENTATION/FY2023-24/Q1/Bajaj Finance Q1 Conference Call Transcript.docx",
+   "bytes": 57056,
+   "sha256": "362deac12d3825e532843cc9c340bbb7783450b2e2c09f2d6ce0975f7c45473b"
+  },
+  {
+   "path": "BAJAJ/INVESTOR PRESENTATION/FY2023-24/Q1/Bajaj Finance Q1 International Investor Presentation.pdf",
+   "bytes": 1075388,
+   "sha256": "beb2d892afc83f006841e196a84ebc8c717406109de50af7d0e2fd0432730cf3"
+  },
+  {
+   "path": "BAJAJ/INVESTOR PRESENTATION/FY2023-24/Q1/Bajaj Finance Q1 Investor Presentation.pdf",
+   "bytes": 1102854,
+   "sha256": "246ba4d7fdec01b49785b3b467434c5fe7b86a076616912d23f96cb80da69f5c"
+  },
+  {
+   "path": "BAJAJ/INVESTOR PRESENTATION/FY2023-24/Q2/Bajaj Finance Q2 Conference Call Transcript.pdf",
+   "bytes": 404398,
+   "sha256": "f8c18182a22d4a910d93a4b2cfa1becf307ae376d3e8f168d3278dec30f23e33"
+  },
+  {
+   "path": "BAJAJ/INVESTOR PRESENTATION/FY2023-24/Q2/Bajaj Finance Q2 International Investor Presentation.pdf",
+   "bytes": 850089,
+   "sha256": "f8a937e56cb141c229bb66b83c36329a33358cb5260623603a46200a87b2c720"
+  },
+  {
+   "path": "BAJAJ/INVESTOR PRESENTATION/FY2023-24/Q2/Bajaj Finance Q2 Investor Presentation.pdf",
+   "bytes": 873007,
+   "sha256": "e2560264d2c48d10359d534d74956dc8e65c780bcfae0629be139cc3e7c14dec"
+  },
+  {
+   "path": "BAJAJ/INVESTOR PRESENTATION/FY2023-24/Q3/Bajaj Finance Q3 Conference Call Transcript.docx",
+   "bytes": 114874,
+   "sha256": "5534ef9d2319871ea847497acccfac177b20e3efc1aad338d982147356669d16"
+  },
+  {
+   "path": "BAJAJ/INVESTOR PRESENTATION/FY2023-24/Q3/Bajaj Finance Q3 International Investor Presentation.pdf",
+   "bytes": 1018219,
+   "sha256": "322ae921590c07b035734a6e5665939aa2a74e8fac64e27462be419e468ad8d7"
+  },
+  {
+   "path": "BAJAJ/INVESTOR PRESENTATION/FY2023-24/Q3/Bajaj Finance Q3 Investor Presentation.pdf",
+   "bytes": 1062616,
+   "sha256": "aca45396f5b7f97c6c82777b4698df8220ae3fcc7bce9a67583b0360f8ab2571"
+  },
+  {
+   "path": "BAJAJ/INVESTOR PRESENTATION/FY2023-24/Q4/Bajaj Finance Q4 Conference Call Transcript.pdf",
+   "bytes": 257633,
+   "sha256": "f8d57fd1160ba4a4e7c1d03500a530099d60f34cbc5409fe2018ea86482d0fca"
+  },
+  {
+   "path": "BAJAJ/INVESTOR PRESENTATION/FY2023-24/Q4/Bajaj Finance Q4 International Investor Presentation.pdf",
+   "bytes": 979451,
+   "sha256": "8e0c075340aa72d10d459f4516aa07f402c19c60fc0a192603b338275d3bcc27"
+  },
+  {
+   "path": "BAJAJ/INVESTOR PRESENTATION/FY2023-24/Q4/Bajaj Finance Q4 Investor Presentation.pdf",
+   "bytes": 1003021,
+   "sha256": "c39b3f02940c6c4a2001bf021466db637399986308d6a0ce922e865d7ac5aafa"
+  },
+  {
+   "path": "BAJAJ/INVESTOR PRESENTATION/FY2024-25/Q1/Bajaj Finance Q1 FY25 Conference Call Transcript.pdf",
+   "bytes": 784328,
+   "sha256": "ad786b20ccd9b5fff6186b524c8def1722257caf155b4046113aa0e3ce31c22d"
+  },
+  {
+   "path": "BAJAJ/INVESTOR PRESENTATION/FY2024-25/Q1/Bajaj Finance Q1 FY25 International Investor Presentation.pdf",
+   "bytes": 1038785,
+   "sha256": "47bf687f05acd560eca30e66a7f8dcb25069d1cc389a621042ec9b4565c27c70"
+  },
+  {
+   "path": "BAJAJ/INVESTOR PRESENTATION/FY2024-25/Q1/Bajaj Finance Q1 FY25 Investor Presentation.pdf",
+   "bytes": 1060792,
+   "sha256": "38a0da9b93bd5fcf306aad7248992874a6160ed7258aa308523b7ffc5f7a73d6"
+  },
+  {
+   "path": "BAJAJ/INVESTOR PRESENTATION/FY2024-25/Q2/Bajaj Finance Q2 FY25 Conference Call Transcript.pdf",
+   "bytes": 475601,
+   "sha256": "2213dcf592e180cfdf3a8d1d619bf8663aababbb00af14c00b765920e348de1a"
+  },
+  {
+   "path": "BAJAJ/INVESTOR PRESENTATION/FY2024-25/Q2/Bajaj Finance Q2 FY25 International Investor Presentation.pdf",
+   "bytes": 930803,
+   "sha256": "24e4a49725cc0ce06dd82bc317be89b13e5c90a4d06a6a54c789af4737d1062a"
+  },
+  {
+   "path": "BAJAJ/INVESTOR PRESENTATION/FY2024-25/Q2/Bajaj Finance Q2 FY25 Investor Presentation.pdf",
+   "bytes": 951875,
+   "sha256": "631f39b2994040bd42f1f08e79a02698121204ab27ccb8790427149882cfd1e7"
+  },
+  {
+   "path": "BAJAJ/INVESTOR PRESENTATION/FY2024-25/Q3/Bajaj Finance Q3 FY25 Conference Call Transcript.pdf",
+   "bytes": 230913,
+   "sha256": "cf033b3a47481b9fc749832ac9f45caf4acdf17e85093f992a58e8730b1a647f"
+  },
+  {
+   "path": "BAJAJ/INVESTOR PRESENTATION/FY2024-25/Q3/Bajaj Finance Q3 FY25 International Investor Presentation.pdf",
+   "bytes": 1207068,
+   "sha256": "a7d3e5e832b93bb7c442d0e65733ce325fd5907db59c79d96203fb94a977c845"
+  },
+  {
+   "path": "BAJAJ/INVESTOR PRESENTATION/FY2024-25/Q3/Bajaj Finance Q3 FY25 Investor Presentation.pdf",
+   "bytes": 1230592,
+   "sha256": "d9efa0e63927b4cfb9aa3364ce93389a50563e566c54485b9467f73a5e896ef4"
+  },
+  {
+   "path": "BAJAJ/INVESTOR PRESENTATION/FY2024-25/Q4/Bajaj Finance Q4 FY25 Conference Call Transcript.pdf",
+   "bytes": 690009,
+   "sha256": "88fb46d96cad33857ef65b85465fac20321f43eed7d27959001d2875294abb1a"
+  },
+  {
+   "path": "BAJAJ/INVESTOR PRESENTATION/FY2024-25/Q4/Bajaj Finance Q4 FY25 International Investor Presentation.pdf",
+   "bytes": 1269885,
+   "sha256": "7c291cb67146c113d635c491aa918ba08ac2e45771591dc80f74a8869f2f27bb"
+  },
+  {
+   "path": "BAJAJ/INVESTOR PRESENTATION/FY2024-25/Q4/Bajaj Finance Q4 FY25 Investor Presentation.pdf",
+   "bytes": 1239707,
+   "sha256": "e9f34f1e1bdd7d7bde03ce7fcf84b236bff873df9dec9f9aa80d2f4ba87cf2b9"
+  },
+  {
+   "path": "BAJAJ/INVESTOR PRESENTATION/FY2025-26/Q1/Bajaj Finance Q1 FY26 Earnings Conference Call Transcript.pdf",
+   "bytes": 481753,
+   "sha256": "8b9992dd5b49bef31a2304dfadacb1c927f8436832ec2ba94f7498d930ee4ed3"
+  },
+  {
+   "path": "BAJAJ/INVESTOR PRESENTATION/FY2025-26/Q1/Bajaj Finance Q1 FY26 International Investor Presentation.pdf",
+   "bytes": 1171388,
+   "sha256": "d041b95eeeaf0603bb9beab155484377c121a3d15c65d206c9f670482a01c164"
+  },
+  {
+   "path": "BAJAJ/INVESTOR PRESENTATION/FY2025-26/Q1/Bajaj Finance Q1 FY26 Investor Presentation.pdf",
+   "bytes": 1190873,
+   "sha256": "344dce6de09fbebc5990f7a6f1bc824821b0cc2aed11576cd8ed37e5fe21b0b7"
+  },
+  {
+   "path": "BAJAJ/INVESTOR PRESENTATION/FY2025-26/Q2/Bajaj Finance Q2 FY26 Earnings Conference Call Transcript.pdf",
+   "bytes": 418682,
+   "sha256": "0a4a2ec62ef9f8b1a5b9a678216d11f5183696288129c2f6208d91c07885d1bf"
+  },
+  {
+   "path": "BAJAJ/INVESTOR PRESENTATION/FY2025-26/Q2/Bajaj Finance Q2 FY26 International Investor Presentation.pdf",
+   "bytes": 1237341,
+   "sha256": "ed7919c6410b5016dc414447f55248f8beea411db0b201db0714d6de72e4e9ec"
+  },
+  {
+   "path": "BAJAJ/INVESTOR PRESENTATION/FY2025-26/Q2/Bajaj Finance Q2 FY26 Investor Presentation.pdf",
+   "bytes": 1257795,
+   "sha256": "71af1adc91900dcab3afa9ffc6795d8beb8b0567a7563869cca6a41cfd6f4d4f"
+  },
+  {
+   "path": "BAJAJ/INVESTOR PRESENTATION/FY2025-26/Q3/Bajaj Finance Q3 FY26 Earnings Conference Call Transcript.pdf",
+   "bytes": 263946,
+   "sha256": "3c094185a313c3680614bee32e6aaf3a62b43b0cc1334a2cb93ccc716fdeabc2"
+  },
+  {
+   "path": "BAJAJ/INVESTOR PRESENTATION/FY2025-26/Q3/Bajaj Finance Q3 FY26 International Investor Presentation.pdf",
+   "bytes": 4515019,
+   "sha256": "0ebf6aafb143de4fcba693c6cdf533fd7196e31d64d303846d4fa140ebcf2ea9"
+  },
+  {
+   "path": "BAJAJ/INVESTOR PRESENTATION/FY2025-26/Q3/Bajaj Finance Q3 FY26 Investor Presentation.pdf",
+   "bytes": 4427002,
+   "sha256": "fa0f148b2aae9bb747f10dc998b0dc2c7e8f2af3bf8180dac49efcbb03cd8665"
+  },
+  {
+   "path": "BAJAJ/INVESTOR PRESENTATION/FY2025-26/Q4/Bajaj Finance Q4 FY26 Earnings Conference Call Transcript.pdf",
+   "bytes": 237885,
+   "sha256": "c81904ae3ec5086f1f0a2bdf31bfd41ab7dacd48bf885a65f2c5d658979e078a"
+  },
+  {
+   "path": "BAJAJ/INVESTOR PRESENTATION/FY2025-26/Q4/Bajaj Finance Q4 FY26 International Investor Presentation.pdf",
+   "bytes": 1384440,
+   "sha256": "91f4097775a34205029da3e660394e8319f21cd6e504669eaf73ada821843b30"
+  },
+  {
+   "path": "BAJAJ/INVESTOR PRESENTATION/FY2025-26/Q4/Bajaj Finance Q4 FY26 Investor Presentation.pdf",
+   "bytes": 1388847,
+   "sha256": "199721a62a2caccd151966bc9f263e9c4bf35f95599aaa728caef27904b22bfb"
+  },
+  {
+   "path": "BAJAJ/PRESS RELEASE/FY23-24/Q1/Q1 Press Release.pdf",
+   "bytes": 954844,
+   "sha256": "c94bd2c10c45c0e8529f9e0430b9a341ee8ff8a255466e47d6970fe03b475fac"
+  },
+  {
+   "path": "BAJAJ/PRESS RELEASE/FY23-24/Q2/Q2 Press Release.pdf",
+   "bytes": 2996267,
+   "sha256": "36620b7555558760552856ba8f1a332fbf7f0b8b46219683ff65292e96e887c2"
+  },
+  {
+   "path": "BAJAJ/PRESS RELEASE/FY23-24/Q3/Q3 Press Release.pdf",
+   "bytes": 3896738,
+   "sha256": "722202947318ce9c703c6946e5e68c4c8de777b8bc1aee444e613a1863a18e0d"
+  },
+  {
+   "path": "BAJAJ/PRESS RELEASE/FY23-24/Q4/Q4 Press Release.pdf",
+   "bytes": 4284171,
+   "sha256": "ef23015f7bd0c30f72b3e1efa9b5887993a2541e60e8015bb22819b3d1bb1e05"
+  },
+  {
+   "path": "BAJAJ/PRESS RELEASE/FY24-25/Q1/Q1 Press Release.pdf",
+   "bytes": 1908197,
+   "sha256": "421ebe2f272b5703620f52c963278b3fb40dbf215b0f707b514b58bf93460b47"
+  },
+  {
+   "path": "BAJAJ/PRESS RELEASE/FY24-25/Q2/Q2 Press Release.pdf",
+   "bytes": 3879773,
+   "sha256": "7085aef098623bc0eb8573aee2a3105f93f2062bb15dd21aaca897436da17b93"
+  },
+  {
+   "path": "BAJAJ/PRESS RELEASE/FY24-25/Q3/Q3 Press Release.pdf",
+   "bytes": 1998054,
+   "sha256": "8aa9653017602d2b839a748f0d7d514da578809284549de0e160890b7524afcb"
+  },
+  {
+   "path": "BAJAJ/PRESS RELEASE/FY24-25/Q4/Q4 Press Release.pdf",
+   "bytes": 5590423,
+   "sha256": "ee4a076d20cb8c10a724d6904e9154f263e33d3a3c5f63c51145cf1a90e970da"
+  },
+  {
+   "path": "BAJAJ/PRESS RELEASE/FY25-26/Q1/Q1 Press release.pdf",
+   "bytes": 1973721,
+   "sha256": "fd1ab305659c539f5e0e91bc62f404937f790b6bc8a0b8ded762c2814074cea3"
+  },
+  {
+   "path": "BAJAJ/PRESS RELEASE/FY25-26/Q2/Q2 Press release.pdf",
+   "bytes": 3974650,
+   "sha256": "02d7bee1fe76598828d20026c1565cb29ecb32642049554bfbf75de0c5878ee2"
+  },
+  {
+   "path": "BAJAJ/PRESS RELEASE/FY25-26/Q3/Q3 Press release.pdf",
+   "bytes": 4589039,
+   "sha256": "c5d517cb4657b4769dbc133326ed7fa88a3cb94e62380a81e5c1fdae95b26c94"
+  },
+  {
+   "path": "BAJAJ/PRESS RELEASE/FY25-26/Q4/Q4 Press release.pdf",
+   "bytes": 5689871,
+   "sha256": "fdb4e739fedc92c1d3fbf1845dd6f8237e1750715511683b30f803c7b585fff3"
+  },
+  {
+   "path": "BAJAJ/shareholding patterns/FY2023-24/Q1/Shareholding Pattern 30.06.2023.pdf",
+   "bytes": 667727,
+   "sha256": "39b63cb1fe7d335e95a25ab40fa939e6cb58fcb6849576d55476ff04e5f72c8b"
+  },
+  {
+   "path": "BAJAJ/shareholding patterns/FY2023-24/Q2/Shareholding Pattern 30.09.2023.pdf",
+   "bytes": 708523,
+   "sha256": "79472ae46335c15af509f43e606abb968d459a45e235f22df8e08d058b4aa103"
+  },
+  {
+   "path": "BAJAJ/shareholding patterns/FY2023-24/Q3/Shareholding Pattern 31.12.2023.pdf",
+   "bytes": 736264,
+   "sha256": "47bbd32673cbc3ecbaff893205e106598bcb1bb93c8c534e3f839fefb7f92d44"
+  },
+  {
+   "path": "BAJAJ/shareholding patterns/FY2023-24/Q4/Shareholding Pattern 31.03.2024.pdf",
+   "bytes": 798872,
+   "sha256": "2ef957151aa166a9f9b016a73d6f92724537bcedfb146eab638c5309f5864612"
+  },
+  {
+   "path": "BAJAJ/shareholding patterns/FY2024-25/Q1/Shareholding Pattern 30.06.2024.pdf",
+   "bytes": 237699,
+   "sha256": "15d6930279e9f5f6ab9f4b4226dedf4d6183830da64474ee3fe7447858c02b40"
+  },
+  {
+   "path": "BAJAJ/shareholding patterns/FY2024-25/Q2/Shareholding pattern 30.09.2024.pdf",
+   "bytes": 1037753,
+   "sha256": "d7aa789107eaac0114cd589716425e94f188c985a97133efabc55154b8cf511c"
+  },
+  {
+   "path": "BAJAJ/shareholding patterns/FY2024-25/Q3/Shareholding pattern 31.12.2024.pdf",
+   "bytes": 779264,
+   "sha256": "aa4ed309547f4b3300b2d0d6d2a51fac85539264b42443811caf19ca11b3cdda"
+  },
+  {
+   "path": "BAJAJ/shareholding patterns/FY2024-25/Q4/Shareholding pattern 31.03.2025.pdf",
+   "bytes": 980077,
+   "sha256": "b5fc2a99c45e1fbdfcae2f89c9e94b9cf69575bf78401b110288870577ffc9b5"
+  },
+  {
+   "path": "BAJAJ/shareholding patterns/FY2025-26/Q1/Shareholding pattern 30.09.2025.pdf",
+   "bytes": 299791,
+   "sha256": "1a1261fd973a8b74333bed5bafbc5fb641c31ac5f7605f71a4d41c321f8be6a0"
+  },
+  {
+   "path": "BAJAJ/shareholding patterns/FY2025-26/Q2/Shareholding pattern 30.06.2025.pdf",
+   "bytes": 283498,
+   "sha256": "4a07b8f53bd14862ef868cb90f29610996900ccdefb949f374f6ed9d0165f76a"
+  },
+  {
+   "path": "BAJAJ/shareholding patterns/FY2025-26/Q3/Shareholding Pattern 31.12.2025.pdf",
+   "bytes": 268101,
+   "sha256": "d0e64984be83bbcbb998e3eff9468ba995d977234ec32389a36897ab6240ffa4"
+  },
+  {
+   "path": "BAJAJ/shareholding patterns/FY2025-26/Q4/Shareholding Pattern 31.03.2026.pdf",
+   "bytes": 284043,
+   "sha256": "158e55a448a46a092193e5009754b62b8d207e8ae67ea78862de2d59821693d2"
+  },
+  {
+   "path": "HDFC/ANNUAL REPORTS/HDFC_Bank_Annual_Report_2023-24.pdf",
+   "bytes": 1626281,
+   "sha256": "4d5e047dde057de182ebfb8307ef63aa28b0b0756a5fddaf6908b979b7c7e6c1"
+  },
+  {
+   "path": "HDFC/ANNUAL REPORTS/HDFC_Bank_Annual_Report_2024_25.pdf",
+   "bytes": 9438688,
+   "sha256": "2a1879eee544526b7cecacb5380c2664f92e0d031361f5d54ffe55370c9487ea"
+  },
+  {
+   "path": "HDFC/ANNUAL REPORTS/HDFC_Bank_Annual_Report_2025-26.pdf",
+   "bytes": 18608098,
+   "sha256": "ec2d162371db0a5b4af04fe1ed78b77bd50e097259e1b940b4155139b20b4848"
+  },
+  {
+   "path": "HDFC/CREDIT RATINGS/crisil/Credit Bulletin.pdf",
+   "bytes": 184959,
+   "sha256": "5b2f46a5938f189a2f1af0969ff1f9d29108802caab62781d9a92d111e58af2a"
+  },
+  {
+   "path": "HDFC/CREDIT RATINGS/crisil/Rating Rationale.pdf",
+   "bytes": 783192,
+   "sha256": "1d739095ac207efc1fe2c922e1bcde8fd6bd6ed20af295c507d0d419abf650c6"
+  },
+  {
+   "path": "HDFC/CREDIT RATINGS/crisil/Rating Rationale1.pdf",
+   "bytes": 733328,
+   "sha256": "702ff8a248e02447239acfc37a8e40341830aff60227a8e4a4aadf8ddf847984"
+  },
+  {
+   "path": "HDFC/CREDIT RATINGS/crisil/Rating Rationale2.pdf",
+   "bytes": 638139,
+   "sha256": "0e7c5665f7dd30d4c0489b3af157cc67807747e6d7c1ab5669d9c87191b14953"
+  },
+  {
+   "path": "HDFC/CREDIT RATINGS/ICRA/HDFC Bank Limited.pdf",
+   "bytes": 754700,
+   "sha256": "d7a5ff5f65435be411c3c7602c40197c6b2f3f422676ed2958b58ed53bc00072"
+  },
+  {
+   "path": "HDFC/Investor_Presentations_Corporate_Governance/FY23-24/Q1/analyst-invite-earnings-call-q1-fy24.pdf",
+   "bytes": 197055,
+   "sha256": "f16a8869c427b7c0835aeff570940080f9acc57a9aca9b6abc7f40e78bbc4222"
+  },
+  {
+   "path": "HDFC/Investor_Presentations_Corporate_Governance/FY23-24/Q1/key-parameters-financial-results-for-the-quarter-ended-june-30--2023.pdf",
+   "bytes": 353548,
+   "sha256": "7cc2a92049deacea2bb2143df7a2061707d497d037c5ef42a6e681c5b8bc2b84"
+  },
+  {
+   "path": "HDFC/Investor_Presentations_Corporate_Governance/FY23-24/Q1/press-release-to-announce-financial-results-for-the-quarter-ended-june-30--2023.pdf",
+   "bytes": 247705,
+   "sha256": "12dc3269a1829efabd43aea78522d476386be2140fd79bb0a66baba1f6227164"
+  },
+  {
+   "path": "HDFC/Investor_Presentations_Corporate_Governance/FY23-24/Q1/q1fy24-earnings-presentation.pdf",
+   "bytes": 431772,
+   "sha256": "ac84aaf9b208708d73484ad897501bc05a492625a61d2c0b05efd40e183def82"
+  },
+  {
+   "path": "HDFC/Investor_Presentations_Corporate_Governance/FY23-24/Q1/transcript-q4-fy23-analyst-earnings-call.pdf",
+   "bytes": 259300,
+   "sha256": "f71f487a88b75f4e79d64161a96051a70ff62d77e0e0ee0da909d71d9de2af13"
+  },
+  {
+   "path": "HDFC/Investor_Presentations_Corporate_Governance/FY23-24/Q2/financial-results-for-the-quarter-and-half-year-ended-september-30--2023.pdf",
+   "bytes": 833853,
+   "sha256": "3dd44e16bd5f0fcb57f4c03f9c463a8d88c2c85911df99ffc5589d1830c0f0de"
+  },
+  {
+   "path": "HDFC/Investor_Presentations_Corporate_Governance/FY23-24/Q2/financial-results-for-the-quarter-ended-june-30--2023.pdf",
+   "bytes": 545057,
+   "sha256": "56843b93e4ce8c77d9ffcdf90640c69a2eae4d42c5d1b7853ea7e0a1e5521c71"
+  },
+  {
+   "path": "HDFC/Investor_Presentations_Corporate_Governance/FY23-24/Q2/key-parameters-financial-results-for-the-quarter-ended-september-30--2023.pdf",
+   "bytes": 356849,
+   "sha256": "f770a1f25e1286d1465341373388601b4c6953e3c6c456a4d9e1bb53611130da"
+  },
+  {
+   "path": "HDFC/Investor_Presentations_Corporate_Governance/FY23-24/Q2/press-release-to-announce-financial-results-for-the-quarter-and-half-year-ended-september-30--2023.pdf",
+   "bytes": 248365,
+   "sha256": "75e3971ea3fcf36e90fc00e24f27835b2371aa5e7e6e0edeffe616f8377383e5"
+  },
+  {
+   "path": "HDFC/Investor_Presentations_Corporate_Governance/FY23-24/Q2/q2fy24-earnings-presentation.pdf",
+   "bytes": 381070,
+   "sha256": "4a635b7fdf7409de3ce1995345a37dadb78681d57b62f73c2bb8cc6a2db5f672"
+  },
+  {
+   "path": "HDFC/Investor_Presentations_Corporate_Governance/FY23-24/Q2/transcript-q1-fy24-analyst-earnings-call.pdf",
+   "bytes": 191609,
+   "sha256": "94ac82c721f6dd0d8f92282d2585d1038b6de729344c475460ab730e58f39167"
+  },
+  {
+   "path": "HDFC/Investor_Presentations_Corporate_Governance/FY23-24/Q3/analyst-invite-earnings-call-q2-fy24.pdf",
+   "bytes": 201376,
+   "sha256": "c872d8bbb46b9ddb046fdfe243d642175a9d6d7ee40698fd42056dfc3653931c"
+  },
+  {
+   "path": "HDFC/Investor_Presentations_Corporate_Governance/FY23-24/Q3/financial-results-for-the-quarter-and-nine-months-ended-december-31--2023.pdf",
+   "bytes": 1311920,
+   "sha256": "ee0f9602e91f13222c37fa5ed73a08f8eb4740b0c66230cc90fbacd0d56494f8"
+  },
+  {
+   "path": "HDFC/Investor_Presentations_Corporate_Governance/FY23-24/Q3/key-parameters-financial-results-for-the-quarter-ended-december-31--2023.pdf",
+   "bytes": 431707,
+   "sha256": "693e356114755871be1bb2bbcc68fc7f48a7390d56a0061b2732b5cd0884a65f"
+  },
+  {
+   "path": "HDFC/Investor_Presentations_Corporate_Governance/FY23-24/Q3/press-release-to-announce-financial-results-for-the-quarter-and-nine-months-ended-december-31--2023.pdf",
+   "bytes": 253128,
+   "sha256": "3f812496bdf95e6c270d1604902f975e5d78cfb81c8c48894c872657b16902a0"
+  },
+  {
+   "path": "HDFC/Investor_Presentations_Corporate_Governance/FY23-24/Q3/q3fy24-earnings-presentation.pdf",
+   "bytes": 627735,
+   "sha256": "5b8ed764d453c72d17445332dfd64c8c59ef28c4124222a163a9825b2d037d3b"
+  },
+  {
+   "path": "HDFC/Investor_Presentations_Corporate_Governance/FY23-24/Q3/transcript--q2-fy24-analyst-earnings-call.pdf",
+   "bytes": 262652,
+   "sha256": "644ea75d2ff5311f10cd01002fbc131c6d91f260465005c45ce9015ddbebad26"
+  },
+  {
+   "path": "HDFC/Investor_Presentations_Corporate_Governance/FY23-24/Q4/analyst-invite-earnings-call-q3-fy24.pdf",
+   "bytes": 199062,
+   "sha256": "fed8c632005c68dcced12082192bcb6f526a0c95ee8b2eb1b7cccb7b4c71f220"
+  },
+  {
+   "path": "HDFC/Investor_Presentations_Corporate_Governance/FY23-24/Q4/financial-results-for-the-year-ended-march-31--2024.pdf",
+   "bytes": 775020,
+   "sha256": "13c5419f28e73d6988ce5692e2a1ba245ff7e43a0ce31917dcbbc9f78b78c51e"
+  },
+  {
+   "path": "HDFC/Investor_Presentations_Corporate_Governance/FY23-24/Q4/key-parameters-financial-results-for-the-quarter-ended-march-31--2024.pdf",
+   "bytes": 435037,
+   "sha256": "42f53da1a708ea83bd3414ebdcc5a912c871b60a5a78eecb788d849c97ab9496"
+  },
+  {
+   "path": "HDFC/Investor_Presentations_Corporate_Governance/FY23-24/Q4/press-release-to-announce-financial-results-for-the-quarter-and-year-ended-march-31--2024.pdf",
+   "bytes": 254719,
+   "sha256": "04251cc0ea788bc506270b1a467c51010a1b0cc3a4faebf57f09b5ef390ff04f"
+  },
+  {
+   "path": "HDFC/Investor_Presentations_Corporate_Governance/FY23-24/Q4/q4fy24-earnings-presentation.pdf",
+   "bytes": 782972,
+   "sha256": "58f9dfd25112cbad99713997437ad8adaea9e9c5ef9912084d3fec0edaf45ddb"
+  },
+  {
+   "path": "HDFC/Investor_Presentations_Corporate_Governance/FY23-24/Q4/transcript---q3-fy24--earnings-call.pdf",
+   "bytes": 524874,
+   "sha256": "dfa0fe6f799e4a9197bfa4b76c46a0edcf22e306ab1a2938838c28fbf7544e49"
+  },
+  {
+   "path": "HDFC/Investor_Presentations_Corporate_Governance/FY24-25/Q1/Q1FY25 Earnings Presentation.pdf",
+   "bytes": 1000867,
+   "sha256": "f3bab51f02d9ea5537eac892195e2e9d78485073aa638a7f2b6cc1a672483274"
+  },
+  {
+   "path": "HDFC/Investor_Presentations_Corporate_Governance/FY24-25/Q1/earnings-call-transcript Q1FY25.pdf",
+   "bytes": 252291,
+   "sha256": "abc9fcaa0fdbe24b7ab01cc1be6bf4673e97458920b972dea46d3973dba76c5e"
+  },
+  {
+   "path": "HDFC/Investor_Presentations_Corporate_Governance/FY24-25/Q1/financial-results-for-the-quarter-ended-june-30-2024.pdf",
+   "bytes": 476242,
+   "sha256": "d7e721a06f784fe8c1ab7fb3426b388b44949ee5a45206a8ad68fd12a72bf916"
+  },
+  {
+   "path": "HDFC/Investor_Presentations_Corporate_Governance/FY24-25/Q1/key-parameters-financial-results-for-the-quarter-ended-june-30-2024.pdf",
+   "bytes": 433966,
+   "sha256": "5db9470ee5102055d9988ef435ccd662a27aaea1aac4912ba5cf1dbf94f5c008"
+  },
+  {
+   "path": "HDFC/Investor_Presentations_Corporate_Governance/FY24-25/Q1/press-release-to-announce-financial-results-for-the-quarter-ended-june-30-2024.pdf",
+   "bytes": 246742,
+   "sha256": "640649fa651fc65614691e7d12330ba2fefa86bb79c9e2bc6738bed65b505f4f"
+  },
+  {
+   "path": "HDFC/Investor_Presentations_Corporate_Governance/FY24-25/Q1/transcript-\u2013-q4-fy24--earnings-call.pdf",
+   "bytes": 271951,
+   "sha256": "636c796ac387687b70663719515101d0b34e93dc9f6b507e99021c7c1ec29585"
+  },
+  {
+   "path": "HDFC/Investor_Presentations_Corporate_Governance/FY24-25/Q2/Q2FY25-earnings-presentation.pdf",
+   "bytes": 795283,
+   "sha256": "732328646a8be86b954d82c43ec1f6395f0ff15d3908fd29053f2c64f6be28ed"
+  },
+  {
+   "path": "HDFC/Investor_Presentations_Corporate_Governance/FY24-25/Q2/earnings-call-transcript-Q2FY25.pdf",
+   "bytes": 262133,
+   "sha256": "16d9523e23816289df52cff9c8fc70e9cfc323628270d7fb506c4c1f15643426"
+  },
+  {
+   "path": "HDFC/Investor_Presentations_Corporate_Governance/FY24-25/Q2/financial-results-for-the-quarter-and-half-year-ended-september-30-2024.pdf",
+   "bytes": 565250,
+   "sha256": "cd9b30f215847b062ea8705d92f60b4e49d604707fd256a7ce84cf68e0cd51fe"
+  },
+  {
+   "path": "HDFC/Investor_Presentations_Corporate_Governance/FY24-25/Q2/key-parameters-financial-results-september-30-2024.pdf",
+   "bytes": 398837,
+   "sha256": "677c5705d8621926cef069c75e06c35fc6bd4fbf6d05e5b0f68557c4f70acdd4"
+  },
+  {
+   "path": "HDFC/Investor_Presentations_Corporate_Governance/FY24-25/Q2/press-release-quarter-and-half-year-ended.pdf",
+   "bytes": 241884,
+   "sha256": "b5a60beee38f8b81068490963eba61f4dfa51fc7cebaa6ea842ee0dd797b6d2c"
+  },
+  {
+   "path": "HDFC/Investor_Presentations_Corporate_Governance/FY24-25/Q3/Earnings-Call-Transcript-Q3FY25.pdf",
+   "bytes": 496122,
+   "sha256": "e692350b18303f8c851e10284473cd05411a643538ffa6349760a07e61814120"
+  },
+  {
+   "path": "HDFC/Investor_Presentations_Corporate_Governance/FY24-25/Q3/Financial-Results-for-the-quarter-and-nine-months-ended-December-31-2024.pdf",
+   "bytes": 598256,
+   "sha256": "fe22b80cd8c0802b92d722462e10d4ffb9bb09b7d38a0398a0d216cc135c89af"
+  },
+  {
+   "path": "HDFC/Investor_Presentations_Corporate_Governance/FY24-25/Q3/Key-Parameters-Financial-Results-for-the-Quarter-ended-December-31-2024.pdf",
+   "bytes": 409151,
+   "sha256": "5bdfe51660addf83c5654194b77270a7e52f86fd45363752513338814755fec3"
+  },
+  {
+   "path": "HDFC/Investor_Presentations_Corporate_Governance/FY24-25/Q3/Press-Release-to-announce-Financial-Results-for-the-quarter-and-nine-months-ended-December-31-2024.pdf",
+   "bytes": 242098,
+   "sha256": "9a655380dd2475703fdeddddbc749c4cd4fdef4c640dfcf7be14547a141d8281"
+  },
+  {
+   "path": "HDFC/Investor_Presentations_Corporate_Governance/FY24-25/Q3/Q3FY25-Earnings-Presentation.pdf",
+   "bytes": 863432,
+   "sha256": "f6269e420b7619d3e2f3a8122ddc3d0c74a3e9d243296d7ef054954e3f5051b3"
+  },
+  {
+   "path": "HDFC/Investor_Presentations_Corporate_Governance/FY24-25/Q4/earnings-call-transcript-q4fy25.pdf",
+   "bytes": 420067,
+   "sha256": "cf40c316af44203b490aaa0154f416c33a22867153d9d0bb184bbc9939a50cc2"
+  },
+  {
+   "path": "HDFC/Investor_Presentations_Corporate_Governance/FY24-25/Q4/financial-results-for-the-quarter-and-year-ended-March-31-2025.pdf",
+   "bytes": 2562344,
+   "sha256": "6c5f091ab14a7d3b97114fe2d59a6a148722e9e67cf43d34cabe10181954cbd7"
+  },
+  {
+   "path": "HDFC/Investor_Presentations_Corporate_Governance/FY24-25/Q4/key-parameters-financial-results-for-the-quarter-ended-march-31-2025.pdf",
+   "bytes": 399194,
+   "sha256": "8e8db4b3c6e9cd07e6f0d3cc50a46db8fcc71c5850636ad653d592cdc600ea21"
+  },
+  {
+   "path": "HDFC/Investor_Presentations_Corporate_Governance/FY24-25/Q4/press-release-to-announce-financial-results-for-the-quarter-and-year-ended-march-31-2025.pdf",
+   "bytes": 242838,
+   "sha256": "4f441a3984f74115a6a4374c4e4a004cd621550e366cc5e853e01067c8c4b098"
+  },
+  {
+   "path": "HDFC/Investor_Presentations_Corporate_Governance/FY24-25/Q4/q4fy25-earnings-presentation.pdf",
+   "bytes": 1671350,
+   "sha256": "338428deeed7ca37d1b4af2d75a25a960c51fc3e6b341c22ea10c13d48366f26"
+  },
+  {
+   "path": "HDFC/Investor_Presentations_Corporate_Governance/FY25-26/Q1/earnings-call-transcript-q2fy26.pdf",
+   "bytes": 245697,
+   "sha256": "506790e425664bb013bf82e96c891c7db359ed2363d3a7e9badb2624d344cb15"
+  },
+  {
+   "path": "HDFC/Investor_Presentations_Corporate_Governance/FY25-26/Q1/financial-results-for-the-quarter-ended-june-30-2025.pdf",
+   "bytes": 591218,
+   "sha256": "aeb152a97a8eef73801ee5cc382e51264b598d71382afef887b9dc6f346ec3e6"
+  },
+  {
+   "path": "HDFC/Investor_Presentations_Corporate_Governance/FY25-26/Q1/key-parameters-financial-results-for-the-quarter-ended-june-30-2025.pdf",
+   "bytes": 153483,
+   "sha256": "3755ad85aab2ced977f5410f9aa9d846b9ea0b3e077f54020cbc09312cf68b16"
+  },
+  {
+   "path": "HDFC/Investor_Presentations_Corporate_Governance/FY25-26/Q1/press-release-june-2025.pdf",
+   "bytes": 245070,
+   "sha256": "550cc5355525aea581c36c6aeb41f6dcad0ac0fedf01a295edc77e7af4cad92d"
+  },
+  {
+   "path": "HDFC/Investor_Presentations_Corporate_Governance/FY25-26/Q2/earnings-call-transcript-q1fy26.pdf",
+   "bytes": 268795,
+   "sha256": "3f4f44bf52ef5708609231153cc8ded2247a9ff131792dd1ca983c3ffad9d929"
+  },
+  {
+   "path": "HDFC/Investor_Presentations_Corporate_Governance/FY25-26/Q2/financial-results-for-the-quarter-and-half-year-ended-september-30-2025.pdf",
+   "bytes": 906381,
+   "sha256": "1bd50a55e92d73b19806a5e77c5404ae2774ef35be9fc52751661b0d9ac4be12"
+  },
+  {
+   "path": "HDFC/Investor_Presentations_Corporate_Governance/FY25-26/Q2/key-parameters-financial-results-for-the-quarter-ended-september-30-2025.pdf",
+   "bytes": 151604,
+   "sha256": "c50e0fdfe90ab1649dbe6accc9d5916b281b7e3e673bb19560fc1a098acda015"
+  },
+  {
+   "path": "HDFC/Investor_Presentations_Corporate_Governance/FY25-26/Q2/press-release-september-2025.pdf",
+   "bytes": 243997,
+   "sha256": "8a6aaa70c301131cca0a3443d113f8e5db559e7a16e5eeb0c529e0ea49ff7808"
+  },
+  {
+   "path": "HDFC/Investor_Presentations_Corporate_Governance/FY25-26/Q2/q1fy26-earnings-presentation.pdf",
+   "bytes": 1633919,
+   "sha256": "e08b2fb063898755a936be5e92d7c63ae0a9ab7daf9d0f9da525c93280089c52"
+  },
+  {
+   "path": "HDFC/Investor_Presentations_Corporate_Governance/FY25-26/Q2/q2fy26-earnings-presentation.pdf",
+   "bytes": 809645,
+   "sha256": "7a931ea8145856efd26baf2184f4907353724e08670de4925a7e9a0154c5ae1e"
+  },
+  {
+   "path": "HDFC/Investor_Presentations_Corporate_Governance/FY25-26/Q4/HDFCB_Q3FY26_Transcript_Final.pdf",
+   "bytes": 619769,
+   "sha256": "b37c4177df243ad7ff2cd946d7bc42fba8de2fce954993ee1f228d39f3f7b270"
+  },
+  {
+   "path": "HDFC/Investor_Presentations_Corporate_Governance/FY25-26/Q4/Q3FY26-earnings-presentation.pdf",
+   "bytes": 813034,
+   "sha256": "0c833d1e9f221f522e9219f8e032f7cced7bfc163983e22d314d47267dbd2012"
+  },
+  {
+   "path": "HDFC/Investor_Presentations_Corporate_Governance/FY25-26/Q4/financial-results-for-the-quarter-and-nine-months-ended-December-31-2025.pdf",
+   "bytes": 639956,
+   "sha256": "48ab883c0de78b68d53cb966ea0926dc2b2821ea4d9584a4c2fbee1d837520cb"
+  },
+  {
+   "path": "HDFC/Investor_Presentations_Corporate_Governance/FY25-26/Q4/key-parameters-financial-results-for-the-quarter-ended-december-31-2025.pdf",
+   "bytes": 99958,
+   "sha256": "2ab1407ceab0a9d21a54d667701245a4060880ab8a097fdc47afe0602dd74f1c"
+  },
+  {
+   "path": "HDFC/Investor_Presentations_Corporate_Governance/FY25-26/Q4/press-release-december-2025.pdf",
+   "bytes": 243772,
+   "sha256": "409e0e7eca6cb5c5637cbdba60c9e730685459a0fab0625b952221a5a8675679"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY23-24/Q1/hdfcbanklaunches2specialtenurefixeddepositschemes.pdf",
+   "bytes": 206441,
+   "sha256": "5a11910cc85651be00a0131def23c109c59f227bd25174f3c849e955bc85c672"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY23-24/Q1/hdfcbanklaunchescattlefinanceschemeintamilnadu.pdf",
+   "bytes": 259950,
+   "sha256": "e508f3fd25cae2011a3182b8e7afad64e9e3191b0f6cd37d5e21949963eb6634"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY23-24/Q1/hdfcbanklaunchesglobaltradeandforextalksalearningcumengagementinitiativeforitscustomers.pdf",
+   "bytes": 260131,
+   "sha256": "da3e77c8c83fc51023e4b1ee468682bccde1bc9a57dd39bf7a5d7ed2216face7"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY23-24/Q1/hdfcbanklaunchesgrameenloanmelainburdwanwestbengal.pdf",
+   "bytes": 260131,
+   "sha256": "da3e77c8c83fc51023e4b1ee468682bccde1bc9a57dd39bf7a5d7ed2216face7"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY23-24/Q1/hdfcbanklaunchesmegacarloanmelaincentralindiaandmaharashtra.pdf",
+   "bytes": 183226,
+   "sha256": "9ba39dc82f6b1f01752537129d0762728ca4904cbc3081b2cec63855d52ac67d"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY23-24/Q1/hdfcbanklaunchesmegacarloanmelainnorthindia.pdf",
+   "bytes": 222073,
+   "sha256": "4729372f0b21f07cf61edfda144545794bea08243719578a35b4de7ef362bab0"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY23-24/Q1/hdfcbanklaunchesoneofthebiggesteverloanmelasinandhrapradesh.pdf",
+   "bytes": 182994,
+   "sha256": "4cc401a6e1c4f3197a2c4cfb39f336548a37e96ff020b101dbd43eb392bb3890"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY23-24/Q1/hdfcbankorganisesmegatwowheelerloanmelainnorthindia.pdf",
+   "bytes": 223625,
+   "sha256": "fdfe40855301a855d2412e1fac424e5e0d80c08fca2633cd4865907239060775"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY23-24/Q1/hdfcbankorganisesoneofthebiggesteverloanmelasinbundelkhandregion.pdf",
+   "bytes": 165720,
+   "sha256": "62b479168dc0a62db3904eb85a298ee97428d4e52cc47cc8741ba1310d0a091e"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY23-24/Q1/hdfcbankparivartangivesnewidentityto30governmentschoolsinuttarpradesh.pdf",
+   "bytes": 257996,
+   "sha256": "b7a90d3724e4b0b4183eb91e7abd0c68f908a8bc57d18d90e3d6f6a60cd23f50"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY23-24/Q1/hdfcbankparivartanlaunches10bedicufacilityinassam.pdf",
+   "bytes": 195129,
+   "sha256": "2f36568f6109fac4fd52578762a13a311b940b2db43d6a0b1aadf4ed1b235e3f"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY23-24/Q1/hdfcbanktelanganagovernmentbackedtaskcometogethertopromotefreshemployment.pdf",
+   "bytes": 253967,
+   "sha256": "ac1f2c44e95536a7a42dbed7bcba031eba4d437271893732a65b4e3d87e81d35"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY23-24/Q1/hdfcbanktolaunchmegatwowheelerloanmelaincentralindia.pdf",
+   "bytes": 223140,
+   "sha256": "18e264a990b33f3509c914ca673e55bae2b26153cfae4e25bada3db347641d67"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY23-24/Q1/hdfcbanktoplant3lakhtreesinmumbaiinpartnershipwithmumbaiportauthority.pdf",
+   "bytes": 189269,
+   "sha256": "830e079573ba0d729b95609281859cd0f1e4778677bf3b21a3b929ded3f9593a"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY23-24/Q1/hdfcltdtomergeintohdfcbankeffectivejuly12023.pdf",
+   "bytes": 145367,
+   "sha256": "3c2a585b8520949a920998c4fbb87fe3f8aa05c73e0aa4cadac21945a5892df2"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY23-24/Q1/press-release-hdfc-bank-opens-doors-to-new-recruits-with-a-special-recruitment-programme.pdf",
+   "bytes": 209336,
+   "sha256": "532bd1815f36a359e958c772462d33933b76c87da5b917cb289df83022a621bb"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY23-24/Q2/hdfcbanklaunchescobrandedcreditcardwithswiggy.pdf",
+   "bytes": 39304,
+   "sha256": "93e87ba423309e497ea7856c8595f8f58832901fbc7d260d3a6987d0f7022a84"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY23-24/Q2/hdfcbanklaunchesgujaratshopathon20.pdf",
+   "bytes": 181011,
+   "sha256": "42b2a57cdda73b8459935bc70c3ac435d459fd6dfad168869029db09bdccdc94"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY23-24/Q2/hdfcbanklaunchespuranigaadinayishuruaatinitiative.pdf",
+   "bytes": 216795,
+   "sha256": "13ec275305f90c2f1ab9bfb1a56525cb1e780d25d1d2f08e5797a6bfc944a836"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY23-24/Q2/hdfcbanklaunchestwowheelerloanmelainuttarpradeshuttarakhand.pdf",
+   "bytes": 173134,
+   "sha256": "9d586a73c4bdf120ad02ef79ef8c04d48cbfd3d3559bc4dcb7f6f1eeccc98645"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY23-24/Q2/hdfcbankonboardsover1lakhcustomersand17lakhmerchantsundercbdcpilotprogramme.pdf",
+   "bytes": 559318,
+   "sha256": "962fd1fdde7c73e71000b122cddaded07fa545792d7c572b28e73d0ecfb01b93"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY23-24/Q2/hdfcbankorganisesgrameenloanmelainkalaburagikarnataka.pdf",
+   "bytes": 170332,
+   "sha256": "e3107ebc2e2a68f933b1d4799a87613b22fcffad16c833065098f0b4cf287348"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY23-24/Q2/hdfcbankpartnerswithstartuptntofosterinnovationandentrepreneurshipintamilnadu.pdf",
+   "bytes": 485881,
+   "sha256": "e15fa30b0e1d4e45f3ba347a4147ce4624919ad019f85ef70e17b63bb31224d2"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY23-24/Q2/hdfcbankpledgestoplant10000treesinpunjab.pdf",
+   "bytes": 166117,
+   "sha256": "4dc38208c2a9cfaf3f9798774aacd802c4a7f6dcfbffab0b7bb782362a6620da"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY23-24/Q3/financialresultsindiangaapforthequarterandhalfyearendedseptember302023.pdf",
+   "bytes": 248341,
+   "sha256": "b9eb08b8ba1b79a3c35786ecfcc0992c14fb4a60882321280c0d8a8b7b3820fa"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY23-24/Q3/hdfcbankciilaunchcropresiduemanagementprojectinpunjab.pdf",
+   "bytes": 200889,
+   "sha256": "df741a659fbd2965d6828f928211f827a5fb4b2e65bf83e62917291e2e8cfe05"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY23-24/Q3/hdfcbankiimkozhikodelivesignsmoutosupportstartupsinkerala.pdf",
+   "bytes": 116708,
+   "sha256": "407a31580b5ecf4dbab59f5160de02e2d087bc0dfb3709290552e900b8e1fd7d"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY23-24/Q3/hdfcbankintroducesitsbankonwheelsvaninashokcirclekoppalkarnataka.pdf",
+   "bytes": 214571,
+   "sha256": "69906792737ebb92b075bd38e896fb809d7f6ba347a15f0af48620fa551fb8ba"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY23-24/Q3/hdfcbankintroducesitsbankonwheelsvanintohanaharyana.pdf",
+   "bytes": 360554,
+   "sha256": "2d4c5682d7a339e55748e6fa79a986602d45a5b9719c37be25ea1666dd62e470"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY23-24/Q3/hdfcbanklaunchesfestivetreats.pdf",
+   "bytes": 286454,
+   "sha256": "fd664e8a8a8acf53f3d718905e1693088539ea8fe7b29652e3c9181738fad7f9"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY23-24/Q3/hdfcbanklaunchesfestivetreatsxpresswaymegaautoloanmelainuttarpradeshanduttarakhand.pdf",
+   "bytes": 224292,
+   "sha256": "6c2249ce01b123eed662a1107fd6efa6527dc9d00a8c41987bdde9819c786bea"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY23-24/Q3/hdfcbanklaunchesmegacarloanmelaincentralindiaandmaharashtra.pdf",
+   "bytes": 183221,
+   "sha256": "f0313411db1463fd906c7d1ea8e1ecd827979dfd8015c4ac074a5b424ea1ab70"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY23-24/Q3/hdfcbanklaunchesmegacarloanmelaingujarat.pdf",
+   "bytes": 125386,
+   "sha256": "9b9c8f1dfd673c564b89671103084a0b12c301113108929bdac61d3d6c10144f"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY23-24/Q3/hdfcbankmarksinternationalfraudawarenessweekwithaconferencetoeducateconsumersonsafedigitalbankingpractices (1).pdf",
+   "bytes": 697845,
+   "sha256": "3fbc3f6c520d43bec3e2aab22213ce6bf13c61e985e4ebab7d05f51fc5873f20"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY23-24/Q3/hdfcbankmarksinternationalfraudawarenessweekwithaconferencetoeducateconsumersonsafedigitalbankingpractices.pdf",
+   "bytes": 697845,
+   "sha256": "3fbc3f6c520d43bec3e2aab22213ce6bf13c61e985e4ebab7d05f51fc5873f20"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY23-24/Q3/hdfcbankorganisesgrameenloanmelainpatangujarat (1).pdf",
+   "bytes": 181633,
+   "sha256": "8b8c555a3a28db4cd308ac76fcaa200178726774115ec82d3465ee250667de73"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY23-24/Q3/hdfcbankorganisesgrameenloanmelainpatangujarat.pdf",
+   "bytes": 181633,
+   "sha256": "8b8c555a3a28db4cd308ac76fcaa200178726774115ec82d3465ee250667de73"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY23-24/Q3/hdfcbankorganisesgrameenloanmelaintrichy.pdf",
+   "bytes": 193901,
+   "sha256": "624e53a689f6810361b51f500ca6cf457768ac83f29705b62e78fc444b67a6b2"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY23-24/Q3/hdfcbankparivartananddhanfoundationinauguratedachillyprocessingunitinmudukulathurramanathapuramdistricttamilnadu.pdf",
+   "bytes": 143171,
+   "sha256": "65520c5b482a794a2759a76adb4faafc653b3cdc6da1209d4e3a27bfa9782a89"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY23-24/Q3/hdfcbankparivartanlaunchesmobilemilkatminmadhyapradesh.pdf",
+   "bytes": 142136,
+   "sha256": "c055588beee6a52ed1d11c9b3894b741e816f60aa71b88b9b9d0c5b72c9375e8"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY23-24/Q3/hdfcbankparivartanlaunchesskilltrainingandlivelihoodenhancementinitiativeinodisha.pdf",
+   "bytes": 85692,
+   "sha256": "6f45a1df404d8f7ef879ab0709977fd4fd538485d1b1d44475257a1ba85bd9ca"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY23-24/Q3/hdfcbankparivartanrenovates49anganwadicentresinkerala.pdf",
+   "bytes": 205169,
+   "sha256": "1d8a054c9d9c38bdf0a2ee505ea70c66b9a6c446ea280ca25501154142f99abe"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY23-24/Q3/hdfcbankparivartanrestorescheckdaminbhakurachhattisgarh (1).pdf",
+   "bytes": 90329,
+   "sha256": "bdfa9d20f4d908536358cef5d1093369e79217a0502dff4a29b037c785fcdb6b"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY23-24/Q3/hdfcbankparivartanrestorescheckdaminbhakurachhattisgarh.pdf",
+   "bytes": 90329,
+   "sha256": "bdfa9d20f4d908536358cef5d1093369e79217a0502dff4a29b037c785fcdb6b"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY23-24/Q3/hdfcbanktoorganiseoneofthelargestblooddonationdriveacross1200citiesand6000centres.pdf",
+   "bytes": 192434,
+   "sha256": "3420ec3f1b97248b50c9bee04f7ab42555f242e6df249883f507144f521bf248"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY23-24/Q3/patialavillagedeclaredthecleanestindistrict.pdf",
+   "bytes": 341075,
+   "sha256": "fb070f6b1cf19e69a0496041afc696925f9a84d83bd7f2d5f5bb7382fe3d845a"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY23-24/Q4/financialresultsindiangaapforthequarterandninemonthsendeddecember312023.pdf",
+   "bytes": 141875,
+   "sha256": "fbc08fd300743dab6d72930f420049400da38f79247383cb62e49f8b9c69a0e9"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY23-24/Q4/hdfcbankactsasasponsoranddestinationbankforfacilitatingasbainsecondarymarket.pdf",
+   "bytes": 73174,
+   "sha256": "410bdc3ce5ac2f54ebe87876c48b6c8dd3e9272234a9b3320eb37975703e2e1e"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY23-24/Q4/hdfcbankandtdbankgroupsignanagreementtosimplifybankingexperienceforindianstudentsincanada.pdf",
+   "bytes": 135587,
+   "sha256": "9454122b4165a0cd519d70d68e2315da68ec8b3bfc81450370deddc80ace2d5e"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY23-24/Q4/hdfcbankexpandssmepaymentsolutionswithlaunchofbusinesscreditcardseriesforselfemployedcommunity.pdf",
+   "bytes": 67895,
+   "sha256": "8c182364e1605647164063e28de05f8ef095ceb7a79511ec77f89f3da7e9376d"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY23-24/Q4/hdfcbanklaunchesxpresswaytwowheelermegaloanmelainuttarpradeshanduttarakhand.pdf",
+   "bytes": 218871,
+   "sha256": "65ffb37e51413f96b64458914811a6f2738c757a9b015394d11df5f026aacd8d"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY23-24/Q4/hdfcbankorganisesgrameenloanmelaatbundirajasthan.pdf",
+   "bytes": 219120,
+   "sha256": "297bf320ff327ddd887f6699d350c94f6d38d52bea51beda0c645a8afd3b4106"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY23-24/Q4/hdfcbankparivartanannouncesstartupgrantsfor30incubators.pdf",
+   "bytes": 179994,
+   "sha256": "69f41ef63f7e2edd9e3c883c553b1f60c8510c4370c4054f3da46f13fa1d5578"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY23-24/Q4/hdfcbankparivartanempowersruraldevelopmentinjharkhand.pdf",
+   "bytes": 78709,
+   "sha256": "fb54aa464c639ff916c3eed2f1dff06e8e5dd3d2c274cae90f7bc36b5f02393e"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY23-24/Q4/hdfcbankparivartaninauguratesitsfirstlearningcorneringurugramforunderprivilegedchildren.pdf",
+   "bytes": 79768,
+   "sha256": "b5c5efec189b42c23952709b6cf5e0e8116fa1ad041758a3ad94c6c85ec2d756"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY23-24/Q4/hdfcbankparivartanlaunches10bedicuprojectinpuducherry.pdf",
+   "bytes": 399154,
+   "sha256": "5db54fb69d1be4a79b5557af70bce94d12b36c45f9ab4fbfc363edd7f8fe855b"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY23-24/Q4/hdfcbankshomeloanbusinessdemonstratesstrongperformance.pdf",
+   "bytes": 84586,
+   "sha256": "e9b44a59660c2bfea6fde9f866e0aae60cf242944654db4448920d5f7c801885"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY23-24/Q4/hdfcbanksignsmouwithsailforcorporatesalaryrelationship.pdf",
+   "bytes": 231095,
+   "sha256": "62d0010a74f160bd9ddfcdbe9060062ae43fba8bdac8c7cc5d7ada76735e1a60"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY23-24/Q4/hdfcbankstarts2024withcomprehensivecyberfraudawarenessworkshopsinnorthindia.pdf",
+   "bytes": 142655,
+   "sha256": "a75ac166b32bf189b70061389c42b1cc65d944db1bb15cda59948ae8cdf89dde"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY23-24/Q4/hdfcbanktodeploytwobankonwheelsvansinayodhyatoenableeaseofbanking.pdf",
+   "bytes": 222509,
+   "sha256": "d21178e70301258f4d5a7d68541acbb680c4caad987d2f1dc4fa88ebac96377f"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY23-24/Q4/hdfcbanktoorganisemegatwowheelerloanmelainnorthindia.pdf",
+   "bytes": 141907,
+   "sha256": "0a49563e58aa04bda905f401ee4a2848a8254c1da46c9f58a7ec1715f2786714"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY24-25/Q1/final-rbi-comment-apr-05-2024-ab.pdf",
+   "bytes": 147288,
+   "sha256": "366b08b5342ca049dddee5ad529fc8d1de0bf76283044fa371b2281f4e54c521"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY24-25/Q1/final-rbi-comment-june-07-2024-ab.pdf",
+   "bytes": 149145,
+   "sha256": "15df40f6da3f32ba60916052fb58630023f144a628cf71417c6ded06c5b02b86"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY24-25/Q1/financial-results-for-the-quarter-and-year-ended-march2024.pdf",
+   "bytes": 251283,
+   "sha256": "f66492f9d008ab25f7a1f5573d6d260f5e0a7f97d29ac163a1f14856b22cbfd0"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY24-25/Q1/hdfc-bank-educated-over-2-lakhs-citizens-on-safe-digital-banking-practices.pdf",
+   "bytes": 310583,
+   "sha256": "bc951d20205dbc68499f5ce5cd307d48a604fd38c9e1a69f773aab04ce2ffda8"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY24-25/Q1/hdfc-bank-empowers-msmes-with-special-knowledge-sessions-26-06-2024.pdf",
+   "bytes": 152068,
+   "sha256": "ad6a5f6021f7848f34cbaac2ff303ccb612468597b0cbd5b4ef65fcadef10854"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY24-25/Q1/hdfc-bank-hosts-fraud-awareness-session-for-its-employees-25june2024.pdf",
+   "bytes": 115520,
+   "sha256": "67fb3c3ddb8ec5d8ca85924436e8c232bdf6dbd69b7404965370cb12aa437a06"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY24-25/Q1/hdfc-bank-introduces-pixel-a-new-generation-of-digital-credit-cards.pdf",
+   "bytes": 97194,
+   "sha256": "83d19f2619b9029a32045108f1863d1568f30bb81b357958d0e190433479351d"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY24-25/Q1/hdfc-bank-launches-mega-car-loan-mela-in-punjab-25june2024.pdf",
+   "bytes": 137270,
+   "sha256": "98e975c878e7957d77be450e3544d509df7dbf361f870d2b123ee4afc3af2ac5"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY24-25/Q1/hdfc-bank-loan-mela-central-india-and-rest-of-maharashta-23-05-2024.pdf",
+   "bytes": 224924,
+   "sha256": "ad26a68a3c31b8facf8bcb0094e4dbae6da3f96d339396481cbf98cc300d482e"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY24-25/Q1/hdfc-bank-opens-new-branch-in-kavaratti-lakshadweep.pdf",
+   "bytes": 74663,
+   "sha256": "8d8a1d0cda06cff5e4c41dc22a8f4ed44a044aa99c26e8a5fa12f3358e5e10a0"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY24-25/Q1/hdfc-bank-pravega-partnership.pdf",
+   "bytes": 110273,
+   "sha256": "ab6b7ffdb363c6a4dc4a668de3fd6e3dbd2c74e97975bff73444040ddc809826"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY24-25/Q1/hdfc-bank-used-car-carnival-final.pdf",
+   "bytes": 218466,
+   "sha256": "01ef431522d0da29e6b8c5cdd4e540f08ac3eb542c19643af7e290f48dae2b57"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY24-25/Q1/hdfc-bank-vigil-aunty-end-of-scam-sale-campaign-wins-a-silver-cannes-lions-21-06-2024.pdf",
+   "bytes": 252596,
+   "sha256": "3273803bb248f014e67fe0ddbdf705ae8f965a2449dc15267bc9d077ca00f023"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY24-25/Q1/pr-hdfc-bank-celent-model-bank-awards.pdf",
+   "bytes": 64177,
+   "sha256": "c45c5264bb2e47cfc743113770d1bf435bbbf956851dc0fe8718ab416eb3d5a6"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY24-25/Q1/press-release-hdfc-bank-launches-xpressway-tw-loan-mela-in-major-branches-in-north.pdf",
+   "bytes": 220476,
+   "sha256": "7021f4fb95a5f30e956f9b24af4a2825dd3f9e05575a42dabac52c3d072baedd"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY24-25/Q1/press-release-ifc-extends-million-to-hdfc-bank.pdf",
+   "bytes": 121098,
+   "sha256": "f303f9d7482bd5d1247719ead3bc6e509fa68d33060ebac89568673adeda1129"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY24-25/Q2/budget-review-hdfc-bank-july-2024.pdf",
+   "bytes": 627940,
+   "sha256": "178f1edc3bac8f4d05ce30acad819a415b17d37fce3492af076509d6538198c0"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY24-25/Q2/hdfc-bank-car-loan-maharashtra-003.pdf",
+   "bytes": 198731,
+   "sha256": "a5b7734f1b4f16080e4f24de5cd21c5f675ce2b75fb30f48cfb328ad054f32ac"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY24-25/Q2/hdfc-bank-launches-edtech-platform-for-students-planning-to-study-abroad.pdf",
+   "bytes": 71843,
+   "sha256": "02d899f5e70f999a9032831cc172d36aade1dbc2e16894352e11c8ef742bca68"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY24-25/Q2/hdfc-bank-launches-new-upi-features.pdf",
+   "bytes": 129857,
+   "sha256": "87b10fa61a7c88685d0aa37a22ce69a74daef1bf4046814086b366a385a282e9"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY24-25/Q2/hdfc-bank-plans-migration-of-core-banking-system-july-1-2024.pdf",
+   "bytes": 82637,
+   "sha256": "7bd2b3b60781f5801e4dd97c09323a57df75ad60de5084824bf0b84c68f06dc5"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY24-25/Q2/hdfc-bank-signs-mou-with-indian-coast-guards.pdf",
+   "bytes": 120678,
+   "sha256": "f8e9814a4e3382332cae6694a956c8068bd4a8bb735989912beb6b3204807e43"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY24-25/Q2/hdfc-bank-strengthens-merchant-offering.pdf",
+   "bytes": 132201,
+   "sha256": "bcc886dd336645f4f463fba69d6219f35e355e5f80857ed0f66623ed0dc81d50"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY24-25/Q2/media-release-giga-29-08-2024.pdf",
+   "bytes": 248083,
+   "sha256": "ca4992d6998d4fb19c7a55cd0c7e4dafa2cd37e6f4c4c4f6b96d85fe229de552"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY24-25/Q2/pr-hdfc-bank-mega-auto-loan-mela-in-uttar-pradesh.pdf",
+   "bytes": 220280,
+   "sha256": "52cce403dc6267d2e9a40896687932ad2071fe9a0c77fcf76f7976342e0320c1"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY24-25/Q2/press-release-hdfc-bank-signs-mou-with-jlr-hdfc-format-leb-frm-210824.pdf",
+   "bytes": 209409,
+   "sha256": "4f459a35d8b849e78beccd274f8260ddff502d84c80295f2657965c56423b0bb"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY24-25/Q2/umeed-niketan-advanced-therapy-center-for-children-with-special-needs-inaugurated-at-air-force-station-palam.pdf",
+   "bytes": 114338,
+   "sha256": "5f41ac2c07bd52f54495308d500189491a712ccb4026e645a9f4966ae45d1809"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY24-25/Q3/hdfc-bank-carries-out-first-gold-forward-deal-from-gift-city.pdf",
+   "bytes": 119417,
+   "sha256": "8263f34eb366fb10896b7921a8610ad726ac13fafcdaa991ed390629b4d95826"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY24-25/Q3/hdfc-bank-inaugurates-first-branch-in-singapore.pdf",
+   "bytes": 124182,
+   "sha256": "930561dce3e374a5544301f4a38c01c3cac723712cd75fdda373c5cc19564894"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY24-25/Q3/hdfc-bank-parivartan.pdf",
+   "bytes": 87900,
+   "sha256": "c6cbcc57ca89d2880cdd59d4565bcf43aa0f68ee2348c9f2f62ac33ad66e4abd"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY24-25/Q3/hdfc-bank-plants-more-than-6000-trees-in-zirakpur-as-a-part-of-treevolution-project.pdf",
+   "bytes": 127580,
+   "sha256": "9988ad544278bfa095ec1b78ecb058772cd1dc4ef686c9822d76259eeb2560ae"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY24-25/Q3/hdfc-bank-to-launch-auto-loan-carnival-in-nct-delhi-haryana-uttarakhand-and-jammu-and-kashmir.pdf",
+   "bytes": 142448,
+   "sha256": "e8c6e0f2b5bbe71c6cb43312a0593d0e6f8c7992d37205ca406c554d5bf9fb80"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY24-25/Q3/hdfc-bank-was-adjudged-as-the-best-private-bank-in-india-at-the-global-private-banking-awards-2024.pdf",
+   "bytes": 126309,
+   "sha256": "7c6770ac12cf70f25bb341d50be6da23e1bd608598c4d50ded3e78c0119fbde1"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY24-25/Q3/media-release-hdfc-bank-celebrates-25-years-in-rajasthan-06-11-2024.pdf",
+   "bytes": 261150,
+   "sha256": "8706e7f8b3eec020d8dcd6ca754a8bbb66c55a9747691221cc1e0ba5198baea3"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY24-25/Q3/media-release-hdfc-bank-mou-in-hubballi-002.pdf",
+   "bytes": 88270,
+   "sha256": "f5b421853e57492bd2a86bdde14dd5cda87cf1bc0476c108581d1f1d580d6228"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY24-25/Q3/media-release-hdfc-bank-risl-rajasthan-31-12-2024.pdf",
+   "bytes": 276605,
+   "sha256": "19702909cadcd54ed89f208f0f94f55bbbc6b36230652f62ab036345614a797c"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY24-25/Q3/media-release-hdfc-bank-toi-14-nov.pdf",
+   "bytes": 125240,
+   "sha256": "1c6e16015c4fb37ba19350b9195856b230b2a54ce8abf50eb27d3a7faaa1d120"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY24-25/Q3/media-release-hdfc-tech-innovators.pdf",
+   "bytes": 225240,
+   "sha256": "86b18d663b2c045532317a8db22eb27a466a75916c098c52c57996b81205eeb4"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY24-25/Q3/pres-release-hdfc-bank-launches-pragati-savings-account-insurance-002.pdf",
+   "bytes": 142234,
+   "sha256": "ae5b296551f30ce313dc4e01a6c69e48253a49a1df8312215945ea58b91182e5"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY24-25/Q3/press-release-hdfc-bank-shares-an-important-message-to-caution-against-digital-arrests.pdf",
+   "bytes": 81618,
+   "sha256": "e8b7d3d6db3dd082bf5ebca55b878af537e59e31488e94d913532abbe41e6282"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY24-25/Q3/press-release-september-2024.pdf",
+   "bytes": 241884,
+   "sha256": "b5a60beee38f8b81068490963eba61f4dfa51fc7cebaa6ea842ee0dd797b6d2c"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY24-25/Q3/press-release-uttarakhand-hdfc-bank-launches-loan-service-centre-in-dehradun.pdf",
+   "bytes": 135627,
+   "sha256": "ad4a503a69ddf1130d7132368196da6a4ab0d87b77d8c1064a71b76f82b85bde"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY24-25/Q4/20250327-tata-neu-hdfc-bank-credit-card-crosses-2-million-mark-final.pdf",
+   "bytes": 130157,
+   "sha256": "d80e71d94c2bf0e53b43dfff4a66fde6a642346de9310597aaa9761e2a253cdc"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY24-25/Q4/budget-review-hdfc-bank-february-2025.pdf",
+   "bytes": 2059915,
+   "sha256": "75364ab7c8e4f80b4926bbde633c31b7feb42e0dcb71305fe7ae9db18e57d424"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY24-25/Q4/hdfc-bank-launches-anmol-salary-account-indias-first-cyber-fraud-cover-integrated-offering-for-psu-employees.pdf",
+   "bytes": 103515,
+   "sha256": "1e7f655947e0a74d4eedce7b73d2ad9eec0cf85610416aea0497adbe91772d0f"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY24-25/Q4/hdfc-bank-signs-mou-with-indian-air-force-and-csc-academy-launches-project-hakk-hawai-anubhavi-kalyan-kendra.pdf",
+   "bytes": 127282,
+   "sha256": "4c63332bc5b03c95be0fb2c697c1981f278fe6fdfaf689b27977403c057800ac"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY24-25/Q4/media-note-hdfc-bank-financiallyeverafter-14-02-2025.pdf",
+   "bytes": 130283,
+   "sha256": "ff6bf33663831aba8d925d6195815d455944fb873cad364cdd5afad00a3cf8f8"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY24-25/Q4/media-release-hdfc-bank-integrates-with-rajasthan-revenue-portal-11-02-2025.pdf",
+   "bytes": 237899,
+   "sha256": "6ceb007e380871a563e2f12485a4949ea398afcf7a5cd5a53a580c9ac8cda345"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY24-25/Q4/pr-hdfc-banks-gift-of-warmth-initiative-brings-relief-to-underserved-communities (1).pdf",
+   "bytes": 29125,
+   "sha256": "16b3c3b981face23066ca20b394880f3ec3e29a135d0b5232bc46a5c7c95eef3"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY24-25/Q4/pr-hdfc-banks-gift-of-warmth-initiative-brings-relief-to-underserved-communities.pdf",
+   "bytes": 29125,
+   "sha256": "16b3c3b981face23066ca20b394880f3ec3e29a135d0b5232bc46a5c7c95eef3"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY24-25/Q4/press-release-bank-on-wheels-at-mahakumbh-prayagraj-final.pdf",
+   "bytes": 116005,
+   "sha256": "f277987c756ffcbb32ef4a0a61e346d95c7b2cb31ac8722ab62ed2fd66860d8a"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY24-25/Q4/press-release-december-2024.pdf",
+   "bytes": 131015,
+   "sha256": "e515eb005aba4a995a9e83d005dabf245e19c29e8ffd4db427d01926438e3ab5"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY24-25/Q4/press-release-hdfc-bank-ujjain-vyapar-mela1-final (1).pdf",
+   "bytes": 108241,
+   "sha256": "54e1389baa20ae7428dd23b6d1b2805b4b51f6375bf68e89c96b1a7112ecbdb8"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY24-25/Q4/press-release-hdfc-bank-ujjain-vyapar-mela1-final.pdf",
+   "bytes": 108241,
+   "sha256": "54e1389baa20ae7428dd23b6d1b2805b4b51f6375bf68e89c96b1a7112ecbdb8"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY24-25/Q4/press-release-varanasi-hdfc-bank-launches-branch-at-kashi-vishwanath-temple.pdf",
+   "bytes": 177931,
+   "sha256": "936ced539ba1adfddf0911f0b87400e0729f4231c9d9c6c181796866890b7910"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY25-26/Q1/hdfc bank phonepe.pdf",
+   "bytes": 671650,
+   "sha256": "35430e0c33097ffd54b1d0caa15501b90c7c5ea0e5066cd3d0efde36c14592a4"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY25-26/Q1/hdfc-bank-auto-loan-mela-maharashtra.pdf",
+   "bytes": 174069,
+   "sha256": "c35b713bd8464ff4d6ef6a2adff62a940eab0708ed35d77ac578f1432aa4321b"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY25-26/Q1/hdfc-bank-hrdp-in-border-villages-v2.pdf",
+   "bytes": 38745,
+   "sha256": "addf10a55607118437926727e252c28c57212f1289f9a5a7184601cd72d9f9a4"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY25-26/Q1/hdfc-bank-parivartan-inaugurates-stem-science-labs-in-10-hearing-challenges.pdf",
+   "bytes": 75228,
+   "sha256": "9893e679968bc216d135373e6441ef6d61306803159e0d9b7d0526fb0b99f662"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY25-26/Q1/macro-view-impact-of-us-reciprocal-tariffs.pdf",
+   "bytes": 983314,
+   "sha256": "8f4288a031091fe315eea325cc3d1770b06154cb9297d103335a894581e6b4fc"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY25-26/Q1/media-statement-11-06-25.pdf",
+   "bytes": 119505,
+   "sha256": "4cb26f0a6b16ba7148081caff6ed39827370fed66400ebf5099488d8485e59ae"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY25-26/Q1/media-statement.pdf",
+   "bytes": 418655,
+   "sha256": "a225b8eb9c9f4d3dfa5260ec73bfe671d02dd3a17c7c5c7946cd9da4bb1cb092"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY25-26/Q1/press-release-earth-day-v3.pdf",
+   "bytes": 83210,
+   "sha256": "05b7b8952471580560222e71d5f950b3155fa2f5df27cc41a5300b291090c7f1"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY25-26/Q1/press-release-euromoney-private-banking-awards-2025-new.pdf",
+   "bytes": 125849,
+   "sha256": "39728af26b0fda366e5fd1edb4f88effaac5b62c1a7c114f2bd8b6a09b3dc6fa"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY25-26/Q1/press-release-hdfc-bank-biz-current-accounts.pdf",
+   "bytes": 244697,
+   "sha256": "165cf14d09c502bfe97ad0a8efa60120b9d8b75943c5702ee12c03ede136571d"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY25-26/Q1/press-release-hdfc-bank-currency-chest-new.pdf",
+   "bytes": 146178,
+   "sha256": "186364ac5fcc1c03f7cac19448b69a4219474ae38dd16b712b2fc7479106c21f"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY25-26/Q1/press-release-hdfc-bank-inaugurates-its-50th-branch-in-nagpur.pdf",
+   "bytes": 184458,
+   "sha256": "e2cdf5f7643110e2345324e145c26e94051519eeb6fe9d1257c4a6c94217a99e"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY25-26/Q1/press-release-twl-carnival-may-15-16.pdf",
+   "bytes": 179024,
+   "sha256": "058de8ce81d70667cc953665e320f84a53c1b21f5eb3804b400dbe9d144e657a"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY25-26/Q1/rbi-comment-june-2025.pdf",
+   "bytes": 105269,
+   "sha256": "42ffbefe66018eddabdf295d8f1adc5e03f4bc2f4fb2e771de62f85cbf76853a"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY25-26/Q1/rbi-comment.pdf",
+   "bytes": 93855,
+   "sha256": "60d5089b452190bec7eec937ff2f4b6e45927bc486cf441dafd7d15520caed0f"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY25-26/Q2/citroen-india-partners-with-hdfc-bank-press-pelease-28ap2026.pdf",
+   "bytes": 253225,
+   "sha256": "b48a7a5a7294c8a42994f22c45d98e14bfdf202a08710c6ce8108a3a0340aba4"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY25-26/Q2/hdfc-bank-educates-over-thousand-teachers-on-safe-digital-banking-practices-sept-2025.pdf",
+   "bytes": 45432,
+   "sha256": "57d33f983dd70ebcf2df25bd311a410b72d04cf95b3955a0fd2753c8793bb07d"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY25-26/Q2/hdfc-bank-organised-financial-inclusion-saturation-camp-in-amritsar.pdf",
+   "bytes": 106500,
+   "sha256": "9e2542fdcae1595f17eefa23e284a2ae3c6ec5ce7fcd4ee463f0764087cd4f11"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY25-26/Q2/media-release-festive-treats-2025-kerala-25-08-2025.pdf",
+   "bytes": 251767,
+   "sha256": "f979df83b4cc023c8202e558b33f5be1d0e0d83b39362439efa2a59baacb2b0e"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY25-26/Q2/media-release-hdfc-bank-corover-19-08-2025.pdf",
+   "bytes": 132061,
+   "sha256": "12b95c82824ce6174112736f81aa89962767f634a5842cd1e311be9da3ee7f9f"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY25-26/Q2/pr-hdfc-bank-auto-loan-mela-in-up.pdf",
+   "bytes": 79742,
+   "sha256": "c94ef0b407ba4ee3139eed8f1d6e4d42234c279afd3667ec8a518fb93d4e3888"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY25-26/Q2/pr-hdfc-bank-parivartan-madhya-pradesh-20-Aug-25.pdf",
+   "bytes": 186966,
+   "sha256": "136d5a83a786fe57a98b79585e29c4dd668401a3cadd6062e896d0649761ce27"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY25-26/Q2/pr-hdfc-bank-parivartan-tamil-nadu-25-Sep-25.pdf",
+   "bytes": 187482,
+   "sha256": "62b8675ee71b86e6382444e7c94ddf80808706753b58016935cefc6ccc71833b"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY25-26/Q2/press-release-hdfc-bank-launches-mega-tw-loan-mela-in-north-india-sept-2025.pdf",
+   "bytes": 85187,
+   "sha256": "376c52b3606f6c605227fd8280cd9bdf5b1cc975f47ed591a9fc5c8268307010"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY25-26/Q2/rbi-comment-august-2025.pdf",
+   "bytes": 108917,
+   "sha256": "86387364839d16ddb369dbdde85fbe9f5b74392ea317dc01360814deade6d01f"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY25-26/Q3/Media-Release_HDFC-Tech-Innovators-2025-09-12-2025.pdf",
+   "bytes": 235237,
+   "sha256": "332991fd9bbeaecc348fb243437125a7bcafb6c2a2653200b67693e24e58b890"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY25-26/Q3/Press-Release-HDFC-Bank-Ranks-1-in-Kantar.pdf",
+   "bytes": 75397,
+   "sha256": "ff6c185bb34963be1591ebf57a0e2452b3bc1968baa9437a3b5e93e38a0ff682"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY25-26/Q3/RBI-comment.pdf",
+   "bytes": 103849,
+   "sha256": "3b2dd87c19dc71d42848f5ee556329c110a9e9c321f62b81782a5e7d3b631772"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY25-26/Q3/hdfc-bank-advises-citizens-about-actions-to-take-post-a-digital-fraud-incident.pdf",
+   "bytes": 65183,
+   "sha256": "f1015e87649701b53ef7d32fde8fbae6791ee5763b84fb46a6fe342777eb23ae"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY25-26/Q3/hdfc-bank-conducted-over-4000-cyber-fraud-awareness-workshops-in-the-country.pdf",
+   "bytes": 198104,
+   "sha256": "e7d7f2dbf0fc7b4707ede82b906b9931ba7d8e37731811e491067962cedcfd18"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY25-26/Q3/media-release-hdfc-bank-walkabout-13-10-2025.pdf",
+   "bytes": 197006,
+   "sha256": "2eafd026a6275c4a9a18f24e3c0bea1e5fa4179b91f81f0cc20ccacd0d6cf1fc"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY25-26/Q3/pr-hdfc-bank-releases-first-csr-report.pdf",
+   "bytes": 203684,
+   "sha256": "a76543c23437f4c4fdc8b825be87900c223a816bc58f0df8fc50c452040463ce"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY25-26/Q3/press-release-hdfc-bank-parivartan-blood-27-Nov-25.pdf",
+   "bytes": 210332,
+   "sha256": "5e7a5eea65c95b2a78b0b736e9f7ea0304cf3e48de35c0502b249242197b5754"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY25-26/Q3/press-release-september-2025.pdf",
+   "bytes": 131768,
+   "sha256": "6d6bc27561554bc66ba0ac2c587cb7a9957d116fa52be744376b3b6ec55e409c"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY25-26/Q4/Media-Statement-from-HDFC-Bank-24.03.26.pdf",
+   "bytes": 80060,
+   "sha256": "a50390b7468ffa613d9af996d1bde27aded48c379717667104d91115a92708cc"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY25-26/Q4/final-pr-hdfc-bank-organises-ride-into-joy-two-wheeler-loan-display-mela-12march2026.pdf",
+   "bytes": 695245,
+   "sha256": "448fb317fbbc4c911e329c3c2c1435ac99ba83bbbd00ee45b8082347acd42991"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY25-26/Q4/hdfc-bank-parivartan-odisha-fy26-v2.pdf",
+   "bytes": 132548,
+   "sha256": "139d53d5fc0bf7c34f3b70883ac7711874e9f684b9502826ea28aeba59225a11"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY25-26/Q4/media-release_hdfc-tech-innovators.pdf",
+   "bytes": 197951,
+   "sha256": "3501fe5234510ac412e75e29c71fa51831b0f70a7b95169148447816f8e1c975"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY25-26/Q4/pr-hdfc-bank-launches-parivartan-skilling-centre-in-bareilly-in-partnership-with-smile-foundation.pdf",
+   "bytes": 174714,
+   "sha256": "265940b9ba612f8e00818e07905b92b89303ee281f6d96efd0c6b58072220d57"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY25-26/Q4/pr-hdfc-bank-mega-auto-loan-mela-in-uttar-pradesh-for-website-12march2026.pdf",
+   "bytes": 330314,
+   "sha256": "3c381da089a53d9ef285ed212a5ec25515ea80b5862fcaee836091e402b671ad"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY25-26/Q4/pr-hdfc-bank-mumbai-marathon-press-release-final.pdf",
+   "bytes": 155660,
+   "sha256": "57237249255671d2956e390f7dd22dda234f210f28739da8e9e8c49d3afe254d"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY25-26/Q4/pr-world-sciene-day-feb2026.pdf",
+   "bytes": 314601,
+   "sha256": "d2d2e6be3d2edb90bc6b8696455f2c8c01d97483040bc4c5a30271e35ead41a6"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY25-26/Q4/press-release-draft-parivartan-startup-grants-fy26-v5.pdf",
+   "bytes": 264211,
+   "sha256": "1c57854148aef0bdf68d32be289a6ec1edc835d327b97fca5d8a409797fb40df"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY25-26/Q4/press-release-euromoney-private banking-awards-2026.pdf",
+   "bytes": 165121,
+   "sha256": "d63e25e4552d2f53604de469cfae24508531ff287cf109afe7d9d79d35aa8b56"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY25-26/Q4/press-release-hdfc-bank-currency-chest-lucknow.pdf",
+   "bytes": 150418,
+   "sha256": "8c658483ed0cb03fae822f7ab51a8043fbbb93586c72912416aff5a37b193d7e"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY25-26/Q4/press-release-hdfc-bank-inaugurates-digital-factory-23feb2026.pdf",
+   "bytes": 129453,
+   "sha256": "19dd1494833ede6bce518b30d4f73c6983191eff343da24e2c2b94c6f0829bd3"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY25-26/Q4/press-release-hdfc-bank-nasscom-foundation-parivartan-skilling-centre-v1.pdf",
+   "bytes": 220782,
+   "sha256": "deeece01539cec4b815aaa3ed653ee7101c376e2eb7310fc1bfaec4c2640711c"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY25-26/Q4/press-release_hdfc-bank-launches-mega-car-loan-mela-in-punjab-04march2026.pdf",
+   "bytes": 137705,
+   "sha256": "b90e08091de6cff2adf6790a53223ba098852d635a9630f4d28a5cc8774e118d"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY25-26/Q4/prv2-hdfc-bank-parivartan-partners-with-smile-foundation-to-deploy-8-mobile-medical-units-across-remote-parts-of-north-india.pdf",
+   "bytes": 124897,
+   "sha256": "b6ce70f44711f0f1706eab8b2106e1a0d4393ee6907c601bcce8a26c16a484e3"
+  },
+  {
+   "path": "HDFC/PRES RELEASES/FY25-26/Q4/rbi-comment (1).pdf",
+   "bytes": 104812,
+   "sha256": "654bd12ad03a014b8efd83fe09f24f9b6facdadece1b33e664ab083fd43b79f7"
+  },
+  {
+   "path": "HDFC/QUATERLY REPORTS/FY23-24/Q1/earnings-call-transcript-q1fy26.pdf",
+   "bytes": 268795,
+   "sha256": "3f4f44bf52ef5708609231153cc8ded2247a9ff131792dd1ca983c3ffad9d929"
+  },
+  {
+   "path": "HDFC/QUATERLY REPORTS/FY23-24/Q1/financial-results-for-the-quarter-ended-june-30-2025.pdf",
+   "bytes": 591218,
+   "sha256": "aeb152a97a8eef73801ee5cc382e51264b598d71382afef887b9dc6f346ec3e6"
+  },
+  {
+   "path": "HDFC/QUATERLY REPORTS/FY23-24/Q1/key-parameters-financial-results-for-the-quarter-ended-june-30-2025.pdf",
+   "bytes": 153483,
+   "sha256": "3755ad85aab2ced977f5410f9aa9d846b9ea0b3e077f54020cbc09312cf68b16"
+  },
+  {
+   "path": "HDFC/QUATERLY REPORTS/FY23-24/Q1/press-release-june-2025.pdf",
+   "bytes": 245070,
+   "sha256": "550cc5355525aea581c36c6aeb41f6dcad0ac0fedf01a295edc77e7af4cad92d"
+  },
+  {
+   "path": "HDFC/QUATERLY REPORTS/FY23-24/Q1/q1fy26-earnings-presentation.pdf",
+   "bytes": 1633919,
+   "sha256": "e08b2fb063898755a936be5e92d7c63ae0a9ab7daf9d0f9da525c93280089c52"
+  },
+  {
+   "path": "HDFC/QUATERLY REPORTS/FY23-24/Q2/earnings-call-transcript-q2fy26.pdf",
+   "bytes": 245697,
+   "sha256": "506790e425664bb013bf82e96c891c7db359ed2363d3a7e9badb2624d344cb15"
+  },
+  {
+   "path": "HDFC/QUATERLY REPORTS/FY23-24/Q2/financial-results-for-the-quarter-and-half-year-ended-september-30-2025.pdf",
+   "bytes": 906381,
+   "sha256": "1bd50a55e92d73b19806a5e77c5404ae2774ef35be9fc52751661b0d9ac4be12"
+  },
+  {
+   "path": "HDFC/QUATERLY REPORTS/FY23-24/Q2/key-parameters-financial-results-for-the-quarter-ended-september-30-2025.pdf",
+   "bytes": 151604,
+   "sha256": "c50e0fdfe90ab1649dbe6accc9d5916b281b7e3e673bb19560fc1a098acda015"
+  },
+  {
+   "path": "HDFC/QUATERLY REPORTS/FY23-24/Q2/press-release-september-2025.pdf",
+   "bytes": 243997,
+   "sha256": "8a6aaa70c301131cca0a3443d113f8e5db559e7a16e5eeb0c529e0ea49ff7808"
+  },
+  {
+   "path": "HDFC/QUATERLY REPORTS/FY23-24/Q2/q2fy26-earnings-presentation.pdf",
+   "bytes": 809645,
+   "sha256": "7a931ea8145856efd26baf2184f4907353724e08670de4925a7e9a0154c5ae1e"
+  },
+  {
+   "path": "HDFC/QUATERLY REPORTS/FY23-24/Q3/HDFCB_Q3FY26_Transcript_Final.pdf",
+   "bytes": 619769,
+   "sha256": "b37c4177df243ad7ff2cd946d7bc42fba8de2fce954993ee1f228d39f3f7b270"
+  },
+  {
+   "path": "HDFC/QUATERLY REPORTS/FY23-24/Q3/Q3FY26-earnings-presentation.pdf",
+   "bytes": 813034,
+   "sha256": "0c833d1e9f221f522e9219f8e032f7cced7bfc163983e22d314d47267dbd2012"
+  },
+  {
+   "path": "HDFC/QUATERLY REPORTS/FY23-24/Q3/financial-results-for-the-quarter-and-nine-months-ended-December-31-2025.pdf",
+   "bytes": 639956,
+   "sha256": "48ab883c0de78b68d53cb966ea0926dc2b2821ea4d9584a4c2fbee1d837520cb"
+  },
+  {
+   "path": "HDFC/QUATERLY REPORTS/FY23-24/Q3/key-parameters-financial-results-for-the-quarter-ended-december-31-2025.pdf",
+   "bytes": 99958,
+   "sha256": "2ab1407ceab0a9d21a54d667701245a4060880ab8a097fdc47afe0602dd74f1c"
+  },
+  {
+   "path": "HDFC/QUATERLY REPORTS/FY23-24/Q3/press-release-december-2025.pdf",
+   "bytes": 243772,
+   "sha256": "409e0e7eca6cb5c5637cbdba60c9e730685459a0fab0625b952221a5a8675679"
+  },
+  {
+   "path": "HDFC/QUATERLY REPORTS/FY23-24/Q4/HDFCBank-Analyst-Apr18-2026-vF.pdf",
+   "bytes": 292868,
+   "sha256": "f2a0b862e5cc9a7af11fd0ac32d3048cce16861519a6f5fcb8b0d568934c11c6"
+  },
+  {
+   "path": "HDFC/QUATERLY REPORTS/FY23-24/Q4/financial-results-for-the-quarter-and-year-ended-March-31-2026.pdf",
+   "bytes": 2150664,
+   "sha256": "7c1dae97293470e39894e2e54ad60876d12f6cb6a6920cde56ea78db0c492b9f"
+  },
+  {
+   "path": "HDFC/QUATERLY REPORTS/FY23-24/Q4/key-parameters-financial-results-for-the-quarter-ended-march-31-2026.pdf",
+   "bytes": 810300,
+   "sha256": "a0ff108e2762f361b72bb0bc4f2baaaf7a35bccbda11b48da5a3675f24c41613"
+  },
+  {
+   "path": "HDFC/QUATERLY REPORTS/FY23-24/Q4/press-release-march-2026.pdf",
+   "bytes": 702743,
+   "sha256": "a410875269daf0ce6f9a385dd8fad988c2e131c9375d4724f9c9fbab5dafed3e"
+  },
+  {
+   "path": "HDFC/QUATERLY REPORTS/FY23-24/Q4/q4fy26-earnings-presentation.pdf",
+   "bytes": 815196,
+   "sha256": "d5d998e80f1210a082f717f0a7b3e128c60089cb94fe106d32d98300054905a6"
+  },
+  {
+   "path": "HDFC/QUATERLY REPORTS/FY24-25/Q1/Q1FY25 Earnings Presentation.pdf",
+   "bytes": 1000867,
+   "sha256": "f3bab51f02d9ea5537eac892195e2e9d78485073aa638a7f2b6cc1a672483274"
+  },
+  {
+   "path": "HDFC/QUATERLY REPORTS/FY24-25/Q1/earnings-call-transcript Q1FY25.pdf",
+   "bytes": 252291,
+   "sha256": "abc9fcaa0fdbe24b7ab01cc1be6bf4673e97458920b972dea46d3973dba76c5e"
+  },
+  {
+   "path": "HDFC/QUATERLY REPORTS/FY24-25/Q1/financial-results-for-the-quarter-ended-june-30-2024.pdf",
+   "bytes": 476242,
+   "sha256": "d7e721a06f784fe8c1ab7fb3426b388b44949ee5a45206a8ad68fd12a72bf916"
+  },
+  {
+   "path": "HDFC/QUATERLY REPORTS/FY24-25/Q1/key-parameters-financial-results-for-the-quarter-ended-june-30-2024.pdf",
+   "bytes": 433966,
+   "sha256": "5db9470ee5102055d9988ef435ccd662a27aaea1aac4912ba5cf1dbf94f5c008"
+  },
+  {
+   "path": "HDFC/QUATERLY REPORTS/FY24-25/Q1/press-release-to-announce-financial-results-for-the-quarter-ended-june-30-2024.pdf",
+   "bytes": 246742,
+   "sha256": "640649fa651fc65614691e7d12330ba2fefa86bb79c9e2bc6738bed65b505f4f"
+  },
+  {
+   "path": "HDFC/QUATERLY REPORTS/FY24-25/Q2/Q2FY25-earnings-presentation.pdf",
+   "bytes": 795283,
+   "sha256": "732328646a8be86b954d82c43ec1f6395f0ff15d3908fd29053f2c64f6be28ed"
+  },
+  {
+   "path": "HDFC/QUATERLY REPORTS/FY24-25/Q2/earnings-call-transcript-Q2FY25.pdf",
+   "bytes": 262133,
+   "sha256": "16d9523e23816289df52cff9c8fc70e9cfc323628270d7fb506c4c1f15643426"
+  },
+  {
+   "path": "HDFC/QUATERLY REPORTS/FY24-25/Q2/financial-results-for-the-quarter-and-half-year-ended-september-30-2024.pdf",
+   "bytes": 565250,
+   "sha256": "cd9b30f215847b062ea8705d92f60b4e49d604707fd256a7ce84cf68e0cd51fe"
+  },
+  {
+   "path": "HDFC/QUATERLY REPORTS/FY24-25/Q2/key-parameters-financial-results-september-30-2024.pdf",
+   "bytes": 398837,
+   "sha256": "677c5705d8621926cef069c75e06c35fc6bd4fbf6d05e5b0f68557c4f70acdd4"
+  },
+  {
+   "path": "HDFC/QUATERLY REPORTS/FY24-25/Q2/press-release-quarter-and-half-year-ended.pdf",
+   "bytes": 241884,
+   "sha256": "b5a60beee38f8b81068490963eba61f4dfa51fc7cebaa6ea842ee0dd797b6d2c"
+  },
+  {
+   "path": "HDFC/QUATERLY REPORTS/FY24-25/Q3/Earnings-Call-Transcript-Q3FY25.pdf",
+   "bytes": 496122,
+   "sha256": "e692350b18303f8c851e10284473cd05411a643538ffa6349760a07e61814120"
+  },
+  {
+   "path": "HDFC/QUATERLY REPORTS/FY24-25/Q3/Financial-Results-for-the-quarter-and-nine-months-ended-December-31-2024.pdf",
+   "bytes": 598256,
+   "sha256": "fe22b80cd8c0802b92d722462e10d4ffb9bb09b7d38a0398a0d216cc135c89af"
+  },
+  {
+   "path": "HDFC/QUATERLY REPORTS/FY24-25/Q3/Key-Parameters-Financial-Results-for-the-Quarter-ended-December-31-2024.pdf",
+   "bytes": 409151,
+   "sha256": "5bdfe51660addf83c5654194b77270a7e52f86fd45363752513338814755fec3"
+  },
+  {
+   "path": "HDFC/QUATERLY REPORTS/FY24-25/Q3/Press-Release-to-announce-Financial-Results-for-the-quarter-and-nine-months-ended-December-31-2024.pdf",
+   "bytes": 242098,
+   "sha256": "9a655380dd2475703fdeddddbc749c4cd4fdef4c640dfcf7be14547a141d8281"
+  },
+  {
+   "path": "HDFC/QUATERLY REPORTS/FY24-25/Q3/Q3FY25-Earnings-Presentation.pdf",
+   "bytes": 863432,
+   "sha256": "f6269e420b7619d3e2f3a8122ddc3d0c74a3e9d243296d7ef054954e3f5051b3"
+  },
+  {
+   "path": "HDFC/QUATERLY REPORTS/FY24-25/Q4/earnings-call-transcript-q4fy25.pdf",
+   "bytes": 420067,
+   "sha256": "cf40c316af44203b490aaa0154f416c33a22867153d9d0bb184bbc9939a50cc2"
+  },
+  {
+   "path": "HDFC/QUATERLY REPORTS/FY24-25/Q4/financial-results-for-the-quarter-and-year-ended-March-31-2025.pdf",
+   "bytes": 2562344,
+   "sha256": "6c5f091ab14a7d3b97114fe2d59a6a148722e9e67cf43d34cabe10181954cbd7"
+  },
+  {
+   "path": "HDFC/QUATERLY REPORTS/FY24-25/Q4/key-parameters-financial-results-for-the-quarter-ended-march-31-2025.pdf",
+   "bytes": 399194,
+   "sha256": "8e8db4b3c6e9cd07e6f0d3cc50a46db8fcc71c5850636ad653d592cdc600ea21"
+  },
+  {
+   "path": "HDFC/QUATERLY REPORTS/FY24-25/Q4/press-release-to-announce-financial-results-for-the-quarter-and-year-ended-march-31-2025.pdf",
+   "bytes": 242838,
+   "sha256": "4f441a3984f74115a6a4374c4e4a004cd621550e366cc5e853e01067c8c4b098"
+  },
+  {
+   "path": "HDFC/QUATERLY REPORTS/FY24-25/Q4/q4fy25-earnings-presentation.pdf",
+   "bytes": 1671350,
+   "sha256": "338428deeed7ca37d1b4af2d75a25a960c51fc3e6b341c22ea10c13d48366f26"
+  },
+  {
+   "path": "HDFC/QUATERLY REPORTS/FY25-26/Q1/analyst-invite-earnings-call-q1-fy24.pdf",
+   "bytes": 197055,
+   "sha256": "f16a8869c427b7c0835aeff570940080f9acc57a9aca9b6abc7f40e78bbc4222"
+  },
+  {
+   "path": "HDFC/QUATERLY REPORTS/FY25-26/Q1/financial-results-for-the-quarter-ended-june-30--2023.pdf",
+   "bytes": 545057,
+   "sha256": "56843b93e4ce8c77d9ffcdf90640c69a2eae4d42c5d1b7853ea7e0a1e5521c71"
+  },
+  {
+   "path": "HDFC/QUATERLY REPORTS/FY25-26/Q1/key-parameters-financial-results-for-the-quarter-ended-june-30--2023.pdf",
+   "bytes": 353548,
+   "sha256": "7cc2a92049deacea2bb2143df7a2061707d497d037c5ef42a6e681c5b8bc2b84"
+  },
+  {
+   "path": "HDFC/QUATERLY REPORTS/FY25-26/Q1/press-release-to-announce-financial-results-for-the-quarter-ended-june-30--2023.pdf",
+   "bytes": 247705,
+   "sha256": "12dc3269a1829efabd43aea78522d476386be2140fd79bb0a66baba1f6227164"
+  },
+  {
+   "path": "HDFC/QUATERLY REPORTS/FY25-26/Q1/q1fy24-earnings-presentation.pdf",
+   "bytes": 431772,
+   "sha256": "ac84aaf9b208708d73484ad897501bc05a492625a61d2c0b05efd40e183def82"
+  },
+  {
+   "path": "HDFC/QUATERLY REPORTS/FY25-26/Q1/transcript-q1-fy24-analyst-earnings-call.pdf",
+   "bytes": 191609,
+   "sha256": "94ac82c721f6dd0d8f92282d2585d1038b6de729344c475460ab730e58f39167"
+  },
+  {
+   "path": "HDFC/QUATERLY REPORTS/FY25-26/Q2/analyst-invite-earnings-call-q2-fy24.pdf",
+   "bytes": 201376,
+   "sha256": "c872d8bbb46b9ddb046fdfe243d642175a9d6d7ee40698fd42056dfc3653931c"
+  },
+  {
+   "path": "HDFC/QUATERLY REPORTS/FY25-26/Q2/financial-results-for-the-quarter-and-half-year-ended-september-30--2023.pdf",
+   "bytes": 833853,
+   "sha256": "3dd44e16bd5f0fcb57f4c03f9c463a8d88c2c85911df99ffc5589d1830c0f0de"
+  },
+  {
+   "path": "HDFC/QUATERLY REPORTS/FY25-26/Q2/key-parameters-financial-results-for-the-quarter-ended-september-30--2023.pdf",
+   "bytes": 356849,
+   "sha256": "f770a1f25e1286d1465341373388601b4c6953e3c6c456a4d9e1bb53611130da"
+  },
+  {
+   "path": "HDFC/QUATERLY REPORTS/FY25-26/Q2/press-release-to-announce-financial-results-for-the-quarter-and-half-year-ended-september-30--2023.pdf",
+   "bytes": 248365,
+   "sha256": "75e3971ea3fcf36e90fc00e24f27835b2371aa5e7e6e0edeffe616f8377383e5"
+  },
+  {
+   "path": "HDFC/QUATERLY REPORTS/FY25-26/Q2/q2fy24-earnings-presentation.pdf",
+   "bytes": 381070,
+   "sha256": "4a635b7fdf7409de3ce1995345a37dadb78681d57b62f73c2bb8cc6a2db5f672"
+  },
+  {
+   "path": "HDFC/QUATERLY REPORTS/FY25-26/Q2/transcript--q2-fy24-analyst-earnings-call.pdf",
+   "bytes": 262652,
+   "sha256": "644ea75d2ff5311f10cd01002fbc131c6d91f260465005c45ce9015ddbebad26"
+  },
+  {
+   "path": "HDFC/QUATERLY REPORTS/FY25-26/Q3/analyst-invite-earnings-call-q3-fy24.pdf",
+   "bytes": 199062,
+   "sha256": "fed8c632005c68dcced12082192bcb6f526a0c95ee8b2eb1b7cccb7b4c71f220"
+  },
+  {
+   "path": "HDFC/QUATERLY REPORTS/FY25-26/Q3/financial-results-for-the-quarter-and-nine-months-ended-december-31--2023.pdf",
+   "bytes": 1311920,
+   "sha256": "ee0f9602e91f13222c37fa5ed73a08f8eb4740b0c66230cc90fbacd0d56494f8"
+  },
+  {
+   "path": "HDFC/QUATERLY REPORTS/FY25-26/Q3/key-parameters-financial-results-for-the-quarter-ended-december-31--2023.pdf",
+   "bytes": 431707,
+   "sha256": "693e356114755871be1bb2bbcc68fc7f48a7390d56a0061b2732b5cd0884a65f"
+  },
+  {
+   "path": "HDFC/QUATERLY REPORTS/FY25-26/Q3/press-release-to-announce-financial-results-for-the-quarter-and-nine-months-ended-december-31--2023.pdf",
+   "bytes": 253128,
+   "sha256": "3f812496bdf95e6c270d1604902f975e5d78cfb81c8c48894c872657b16902a0"
+  },
+  {
+   "path": "HDFC/QUATERLY REPORTS/FY25-26/Q3/q3fy24-earnings-presentation.pdf",
+   "bytes": 627735,
+   "sha256": "5b8ed764d453c72d17445332dfd64c8c59ef28c4124222a163a9825b2d037d3b"
+  },
+  {
+   "path": "HDFC/QUATERLY REPORTS/FY25-26/Q3/transcript---q3-fy24--earnings-call.pdf",
+   "bytes": 524874,
+   "sha256": "dfa0fe6f799e4a9197bfa4b76c46a0edcf22e306ab1a2938838c28fbf7544e49"
+  },
+  {
+   "path": "HDFC/QUATERLY REPORTS/FY25-26/Q4/financial-results-for-the-year-ended-march-31--2024.pdf",
+   "bytes": 775020,
+   "sha256": "13c5419f28e73d6988ce5692e2a1ba245ff7e43a0ce31917dcbbc9f78b78c51e"
+  },
+  {
+   "path": "HDFC/QUATERLY REPORTS/FY25-26/Q4/key-parameters-financial-results-for-the-quarter-ended-march-31--2024.pdf",
+   "bytes": 435037,
+   "sha256": "42f53da1a708ea83bd3414ebdcc5a912c871b60a5a78eecb788d849c97ab9496"
+  },
+  {
+   "path": "HDFC/QUATERLY REPORTS/FY25-26/Q4/press-release-to-announce-financial-results-for-the-quarter-and-year-ended-march-31--2024.pdf",
+   "bytes": 254719,
+   "sha256": "04251cc0ea788bc506270b1a467c51010a1b0cc3a4faebf57f09b5ef390ff04f"
+  },
+  {
+   "path": "HDFC/QUATERLY REPORTS/FY25-26/Q4/q4fy24-earnings-presentation.pdf",
+   "bytes": 782972,
+   "sha256": "58f9dfd25112cbad99713997437ad8adaea9e9c5ef9912084d3fec0edaf45ddb"
+  },
+  {
+   "path": "HDFC/QUATERLY REPORTS/FY25-26/Q4/transcript-\u2013-q4-fy24--earnings-call.pdf",
+   "bytes": 271951,
+   "sha256": "636c796ac387687b70663719515101d0b34e93dc9f6b507e99021c7c1ec29585"
+  },
+  {
+   "path": "HDFC/SHAREHOLDING PATTERNS/FY23-24/Q1/june23.pdf",
+   "bytes": 3371220,
+   "sha256": "7cfde5bf4b5364bd92253d82bd18c76162b14f2e1c3b25d7d0c9d7ce3ca75203"
+  },
+  {
+   "path": "HDFC/SHAREHOLDING PATTERNS/FY23-24/Q2/september-twenty-three.pdf",
+   "bytes": 226407,
+   "sha256": "8d0aa3e725a4a81357b856f89fc42c47203d4cca1513799631286e730d5866af"
+  },
+  {
+   "path": "HDFC/SHAREHOLDING PATTERNS/FY23-24/Q2/shp-post-merger.pdf",
+   "bytes": 181276,
+   "sha256": "1cc138136e1b260b56291f9f6f660530e6811e816d9c6668b536e9a8b20209e2"
+  },
+  {
+   "path": "HDFC/SHAREHOLDING PATTERNS/FY23-24/Q3/december-twenty-three.pdf",
+   "bytes": 226154,
+   "sha256": "ecb60c7d18ad03a0ba7a2f1fcf7fd0a8e316895cfe2bdc5ff58d4c1858949f00"
+  },
+  {
+   "path": "HDFC/SHAREHOLDING PATTERNS/FY23-24/Q4/march-twenty-four.pdf",
+   "bytes": 114378,
+   "sha256": "3b5bbf7d516f64008d81c7eedb7683b509efca1e4c7bd9dc67a6d94f033edb67"
+  },
+  {
+   "path": "HDFC/SHAREHOLDING PATTERNS/FY24-25/Q1/june-twenty-four.pdf",
+   "bytes": 227489,
+   "sha256": "c0fcf08834cedf3f3b260c66f440115d48cde3d20d2789cc4cf778553bf91ada"
+  },
+  {
+   "path": "HDFC/SHAREHOLDING PATTERNS/FY24-25/Q2/september-twenty-four.pdf",
+   "bytes": 114345,
+   "sha256": "62bfc7c92946d25b64216ac652f33cd3166103287aeadf9217057bed81c949ef"
+  },
+  {
+   "path": "HDFC/SHAREHOLDING PATTERNS/FY24-25/Q3/Share-Holding-Pattern-31-12-2024.pdf",
+   "bytes": 227253,
+   "sha256": "7a90dd921d65f52d1eb7d356d41ed664a6301ae751e9de8d11aaf6e6e99a2db9"
+  },
+  {
+   "path": "HDFC/SHAREHOLDING PATTERNS/FY24-25/Q4/march-twenty-five.pdf",
+   "bytes": 227284,
+   "sha256": "7805493226a51d108274cf49b2965057e4e366a597b977ba6e974540df3083e1"
+  },
+  {
+   "path": "HDFC/SHAREHOLDING PATTERNS/FY25-26/Q1/june-twenty-five.pdf",
+   "bytes": 354628,
+   "sha256": "c4f5c5c99f767dec68cfc0c1c0f6b7968c7d85a1358835011badb4816b22e0ab"
+  },
+  {
+   "path": "HDFC/SHAREHOLDING PATTERNS/FY25-26/Q2/september-twenty-five.pdf",
+   "bytes": 350450,
+   "sha256": "20437d3c0998dc7b3fb62c12d7a03b68650cffc3fbebd5db057d0aec4388e883"
+  },
+  {
+   "path": "HDFC/SHAREHOLDING PATTERNS/FY25-26/Q3/SHP-Dec-2025.pdf",
+   "bytes": 347966,
+   "sha256": "bd1b6c34d42054ad3d5f33281e6415a120638d650c2682f0d27848dad1d53b81"
+  },
+  {
+   "path": "HDFC/SHAREHOLDING PATTERNS/FY25-26/Q4/Shareholding_Pattern_Website.pdf",
+   "bytes": 352319,
+   "sha256": "4429f49f5efb02688f3cc0d4a036394c043f04e2807bd53eeea6cd0c64ebf133"
+  },
+  {
+   "path": "SBI/ANNUAL REPORTS/sbi-AR-2023-24.pdf",
+   "bytes": 15829529,
+   "sha256": "a8f75daea4f0cc7e9251805f87f773a01f85c6aae5721c72ba8f90253ba7ca2b"
+  },
+  {
+   "path": "SBI/ANNUAL REPORTS/sbi-AR-2024-25.pdf",
+   "bytes": 20038294,
+   "sha256": "1e79f8ff3fa1ceb953ff8237e9692a618e21d5a9b4293db8c4d97c18f9a755d2"
+  },
+  {
+   "path": "SBI/ANNUAL REPORTS/sbi-AR-2025-26.pdf",
+   "bytes": 13788418,
+   "sha256": "59fbd77f7da04f1c792462fd42693408d42cb3b36fcfc0e5a0bc76944c8a25fb"
+  },
+  {
+   "path": "SBI/BOARD_APPROVED POLICIES/FY24-25/Fraud+Prevention+Policy+FY26.pdf",
+   "bytes": 83731,
+   "sha256": "dfecf250f7cae1b1f6e45a3aa7d46a812010755961eb5f41cc9ac6c1e6a53780"
+  },
+  {
+   "path": "SBI/BOARD_APPROVED POLICIES/FY24-25/Policy+for+Payment+of+Commission+FY26.pdf",
+   "bytes": 279213,
+   "sha256": "8cb53588a16f22e43d5a74d85734821502e3a2e334f0e4a639457519636afeee"
+  },
+  {
+   "path": "SBI/BOARD_APPROVED POLICIES/FY24-25/Product+Management+and+Pricing+Policy+FY26.pdf",
+   "bytes": 297905,
+   "sha256": "36d376a4302b7de77a11085797445cc5539a9bdaee04ef9bfddddb1e0e72c572"
+  },
+  {
+   "path": "SBI/BOARD_APPROVED POLICIES/FY25-26/Fraud+Prevention+Policy+FY26.pdf",
+   "bytes": 83731,
+   "sha256": "dfecf250f7cae1b1f6e45a3aa7d46a812010755961eb5f41cc9ac6c1e6a53780"
+  },
+  {
+   "path": "SBI/BOARD_APPROVED POLICIES/FY25-26/Policy+for+Payment+of+Commission+FY26.pdf",
+   "bytes": 279213,
+   "sha256": "8cb53588a16f22e43d5a74d85734821502e3a2e334f0e4a639457519636afeee"
+  },
+  {
+   "path": "SBI/BOARD_APPROVED POLICIES/FY25-26/Product+Management+and+Pricing+Policy+FY26.pdf",
+   "bytes": 297905,
+   "sha256": "36d376a4302b7de77a11085797445cc5539a9bdaee04ef9bfddddb1e0e72c572"
+  },
+  {
+   "path": "SBI/Investor_Presentations/FY23-24/Q1/sbi-life-analyst-call-details-quarter1-fy2023-24.mp3",
+   "bytes": 8748144,
+   "sha256": "c0d74a70298be6b7fceadfbbe9f825164872ee17707e40c5b8c97dbc212125d8"
+  },
+  {
+   "path": "SBI/Investor_Presentations/FY23-24/Q1/sbi-life-analyst-presentation-june-2023.pdf",
+   "bytes": 2988506,
+   "sha256": "792d3fba65d1202a917ede186c53165ef61d8bbd5809128e2b827eeb47d54d9f"
+  },
+  {
+   "path": "SBI/Investor_Presentations/FY23-24/Q1/sbi-life-insurance-company-ltd-conference-call-details-june-2023.pdf",
+   "bytes": 90338,
+   "sha256": "d94fc0943d13c1869bf292a07054ec4428b992e8eb02df397be871f021f78d54"
+  },
+  {
+   "path": "SBI/Investor_Presentations/FY23-24/Q1/transcript-of-earnings-conference-call-for-q1-of-fy-202324.pdf",
+   "bytes": 379920,
+   "sha256": "7b99e328806d3665c8f37d50baa4aae60efcb4d896b7ff04a5c86641196cfa9c"
+  },
+  {
+   "path": "SBI/Investor_Presentations/FY23-24/Q2/sbi-life-analyst-call-details-h1-fy2023-24.pdf",
+   "bytes": 88684,
+   "sha256": "6523b5cd28d910e51302601c5b5bae4f83208cc8f6dd2d6bdc3b81142d9c1b21"
+  },
+  {
+   "path": "SBI/Investor_Presentations/FY23-24/Q2/sbi-life-analyst-presentation-h1-fy24.pdf",
+   "bytes": 3010445,
+   "sha256": "87c69825a9a1585e88f92551727cbc98272de37c250d53237cd42605ab351286"
+  },
+  {
+   "path": "SBI/Investor_Presentations/FY23-24/Q2/sbi-life-insurance-company-ltd-conference-call-details-september.pdf",
+   "bytes": 86933,
+   "sha256": "7c714a1f3946b8d1c9e4c0860ec2fca8ec5450565d9a3fec87e5531c3b31b5d5"
+  },
+  {
+   "path": "SBI/Investor_Presentations/FY23-24/Q2/sbi-life-q2-results-call-fy24.mp3",
+   "bytes": 7777728,
+   "sha256": "28f2e8929bb175914ed09e4ef2f25ed3e10edf96647adf4e0d661a65caa43dd4"
+  },
+  {
+   "path": "SBI/Investor_Presentations/FY23-24/Q2/transcript-of-earnings-conference-call-for-q2-of-fy-202324.pdf",
+   "bytes": 315002,
+   "sha256": "e046698faa4dbf7f1f8a33727d25cd3511aa7d99f23336e92071c85309472270"
+  },
+  {
+   "path": "SBI/Investor_Presentations/FY23-24/Q3/sbi-life-analyst-call-details-quarter3-fy23.mp3",
+   "bytes": 8580096,
+   "sha256": "7a188800aeef787fd34bafef6de011601cd7f86c476e050f4df5bfac081d1341"
+  },
+  {
+   "path": "SBI/Investor_Presentations/FY23-24/Q3/sbi-life-analyst-presentation-december-2023.pdf",
+   "bytes": 1959136,
+   "sha256": "36fd39e9b6ce1ee2c2a7fb8404680702e39033315d788a51c8829bb6a97f3c2e"
+  },
+  {
+   "path": "SBI/Investor_Presentations/FY23-24/Q3/transcript-of-earnings-conference-call-0305.pdf",
+   "bytes": 1498524,
+   "sha256": "5ed9b23fe0848dac617cf328b55b2fa784dc8555dfa064446ebeeabf3cedf66a"
+  },
+  {
+   "path": "SBI/Investor_Presentations/FY23-24/Q3/transcript-of-earnings-conference-call-for-q3.pdf",
+   "bytes": 378215,
+   "sha256": "74020f63cc67d531e8eb982d561f7b5741d0fa727594e2b20082155aa654832c"
+  },
+  {
+   "path": "SBI/Investor_Presentations/FY23-24/Q4/sbi-life-analyst-call-details-quarter4-fy2324.mp3",
+   "bytes": 6955488,
+   "sha256": "71370c0cb143b64118ffbb294f6736cef082e151efb8bfd8b7c95110de806a85"
+  },
+  {
+   "path": "SBI/Investor_Presentations/FY23-24/Q4/sbi-life-analyst-presentation-march-2024.pdf",
+   "bytes": 3112583,
+   "sha256": "f2181de480deb8bc3a8fb96cd891772b5ae4f9aacf0ba32351d2e918ea97876f"
+  },
+  {
+   "path": "SBI/Investor_Presentations/FY24-25/Q1/sbi-life-analyst-call-details-quarter1-fy24-25.mp3",
+   "bytes": 6627024,
+   "sha256": "bb6cc27fe300a4436b53d8fce779c26daa523c7303f9468fc5a382acfcd0e8db"
+  },
+  {
+   "path": "SBI/Investor_Presentations/FY24-25/Q1/sbi-life-analyst-presentation-july-2024.pdf",
+   "bytes": 2926590,
+   "sha256": "bf5a7197e80e52519e95ac9a020f787463f76575b9686319f2e22fa4d21c129e"
+  },
+  {
+   "path": "SBI/Investor_Presentations/FY24-25/Q1/transcript-of-earnings-conference-call-2407.pdf",
+   "bytes": 196483,
+   "sha256": "5ef18a77da7b427a9e2e6325c5b850fdce5eb296fc2e4d8cef038613a49d257f"
+  },
+  {
+   "path": "SBI/Investor_Presentations/FY24-25/Q2/sbi-life-analyst-call-details-quarter2-fy2425.mp3",
+   "bytes": 10047312,
+   "sha256": "5c360d83fc9d27e6217300f8ebbd5f2b4cd86381a93d00f8360e0cecdb8d3593"
+  },
+  {
+   "path": "SBI/Investor_Presentations/FY24-25/Q2/sbi-life-analyst-presentation-oct-2024.pdf",
+   "bytes": 2942390,
+   "sha256": "44991516d8f5febf8663dba9bb107f07808f0bd2ea38eff6f9048be240426767"
+  },
+  {
+   "path": "SBI/Investor_Presentations/FY24-25/Q2/transcript-of-earnings-conference-call-2310.pdf",
+   "bytes": 265254,
+   "sha256": "c4a84fcf04a670822d8d516339fcfdac8472f6bf9001b86d5249e3e3307a1959"
+  },
+  {
+   "path": "SBI/Investor_Presentations/FY24-25/Q3/sbi-life-analyst-call-details-quarter3-fy2425.mp3",
+   "bytes": 8755200,
+   "sha256": "ab30d935318c3581adae87f931c0907dced66fbfeab2e0792143bbaa07505bd9"
+  },
+  {
+   "path": "SBI/Investor_Presentations/FY24-25/Q3/sbi-life-analyst-presentation-jan-2025.pdf",
+   "bytes": 3069971,
+   "sha256": "001a635c1a64d21ad4699ecce30a44ade1c4ac10494442fc3137ae203037251a"
+  },
+  {
+   "path": "SBI/Investor_Presentations/FY24-25/Q3/transcript-of-earnings-conference-call-1701.pdf",
+   "bytes": 268652,
+   "sha256": "373f70f316f397066d0d9d0c923716dd21b42225fec65372e0e64940ce4100ea"
+  },
+  {
+   "path": "SBI/Investor_Presentations/FY24-25/Q4/SBILifeInsurance-Earnings-Q4%2BFY25.pdf",
+   "bytes": 250071,
+   "sha256": "c1a28074c8fd0c2f915fdefeaa9b6c070595404a4359eec4d6441dbce1633638"
+  },
+  {
+   "path": "SBI/Investor_Presentations/FY24-25/Q4/sbi-life-analyst-call-details-quarter4-fy2425.mp3",
+   "bytes": 7915536,
+   "sha256": "445e372b95548df4ab7e6f5721c5d241ada0fc20798bb2b56e37532fe15ef491"
+  },
+  {
+   "path": "SBI/Investor_Presentations/FY24-25/Q4/sbi-life-analyst-presentation-april-2025.pdf",
+   "bytes": 5129378,
+   "sha256": "b08610b7d7f20862a25d585992b1240aed81c539d96a2cd2f2ed3ac036671315"
+  },
+  {
+   "path": "SBI/Investor_Presentations/FY25-26/10039627.mp3",
+   "bytes": 7693200,
+   "sha256": "a2c524326085f36e7ac1091776c583fc5d337b13819387e6b754a4e74aeca8c1"
+  },
+  {
+   "path": "SBI/Investor_Presentations/FY25-26/10042058.mp3",
+   "bytes": 9060480,
+   "sha256": "bb83053dd59e9d90dbffa6e51ee36c0ce6f9c8b2bf93e82e8d58c4c66a61bdba"
+  },
+  {
+   "path": "SBI/Investor_Presentations/FY25-26/SBI%2BLife%2BQ1%2BFY26%2BCall%2BRecording.mp3",
+   "bytes": 7712208,
+   "sha256": "1cc5b199b610f8b6b324bc37ce8c57e19600c5f41eb0f8e59e1bdc9dbab618d4"
+  },
+  {
+   "path": "SBI/Investor_Presentations/FY25-26/Q1/SBILife%2BInsurance-Earnings%2Bcalls%2B-Q1%2BFY26.pdf",
+   "bytes": 260659,
+   "sha256": "e47ba403b1e6e08d168473cc3c7ac41ee889ba90e67e427219d46b7e3ffb3ce1"
+  },
+  {
+   "path": "SBI/Investor_Presentations/FY25-26/Q1/sbi-life-analyst-presentation-july-2025.pdf",
+   "bytes": 5667307,
+   "sha256": "cca76e683eb1d60ee3730f0879d0b30b17c4b4c94851c2be8f6793d5fb3f3d22"
+  },
+  {
+   "path": "SBI/Investor_Presentations/FY25-26/Q2/SBI%2BLife%2BAnalyst%2BCall%2BRecording%2BQuarter2%2BFY%2B2025-26+%281%29.mp3",
+   "bytes": 7198704,
+   "sha256": "b6e5381ddb73c83bab22004d46c6f19d8717e2948837a4d8948c0faedace5786"
+  },
+  {
+   "path": "SBI/Investor_Presentations/FY25-26/Q2/SBI%2BLife%2BInvestor%2BPresentation%2B9MFY26.pdf",
+   "bytes": 2672263,
+   "sha256": "c37516b0d97c9eee74e512b5120153414b6f3f7f2edd9fd367835d623f260e97"
+  },
+  {
+   "path": "SBI/Investor_Presentations/FY25-26/Q2/SBI%2BLife%2BInvestor%2BPresentation%2BH1FY26_vf.pdf",
+   "bytes": 2730447,
+   "sha256": "226b17b3cc9de49cf73f644c9c945678d428bc3163868f07789be44a2c2b95fc"
+  },
+  {
+   "path": "SBI/Investor_Presentations/FY25-26/Q2/SBILife%2BInsurance-Earnings%2Bcalls%2B-H1%2BFY26.pdf",
+   "bytes": 247330,
+   "sha256": "e4dd3c681d347096e2baaed0c25363a2f61caaef5d949fa170c783116f2efb42"
+  },
+  {
+   "path": "SBI/Investor_Presentations/FY25-26/Q3/SBI+Life+Investor+Presentation+FY26.pdf",
+   "bytes": 2885938,
+   "sha256": "184bd6418f820d87fef734761d17c620004c57cde91661bb3ca3794091238d25"
+  },
+  {
+   "path": "SBI/Investor_Presentations/FY25-26/Q4/ECTranscriptSE28042026_signed.pdf",
+   "bytes": 439433,
+   "sha256": "4bf10f45f2e9fadfce0df0bf530b86c0dad99dcbff828ed019013fa7e2b7d20b"
+  },
+  {
+   "path": "SBI/Investor_Presentations/FY25-26/Q4/SBILife%2BInsurance-Earnings%2BCall%2BTranscript%2B-9M%2BFY26.pdf",
+   "bytes": 258877,
+   "sha256": "92b6082bd14c9876a61052476e37fee783e2dcc57c5cd58f2f4b7abad6befc4c"
+  },
+  {
+   "path": "SBI/PRESS RELEASE/FY23-24/Q1/sbi-life-uafr-ad-i-sebi-june-2023.pdf",
+   "bytes": 1810999,
+   "sha256": "373cbdd4dc826f167cd70746395c195dea2d22434ecf27d2111288de2e9fa52c"
+  },
+  {
+   "path": "SBI/PRESS RELEASE/FY23-24/Q2/sbi-life-afr-ad-i-sebi-october-2023.pdf",
+   "bytes": 999890,
+   "sha256": "5b6a81107b0a5b8d240fa0a8e9e99fdcc76cac2d0ebde52093f221151fb8049e"
+  },
+  {
+   "path": "SBI/PRESS RELEASE/FY23-24/Q3/sbi-life-afr-ad-i-sebi-dec-2023.pdf",
+   "bytes": 232833,
+   "sha256": "d3e07953aad1d707b471531dc6a9b42ad7b35136d5d6dead36d2ee5e495db754"
+  },
+  {
+   "path": "SBI/PRESS RELEASE/FY23-24/Q4/sbi-life-afr-ad-i-sebi-march-2024.pdf",
+   "bytes": 987425,
+   "sha256": "ff2fe2a971c82c7d36a2e75e0ce61e6b0c2212c6a608e448fbcff6720c804289"
+  },
+  {
+   "path": "SBI/PRESS RELEASE/FY24-25/Q1/sbi-life-afr-ad-i-sebi-july-2025.pdf",
+   "bytes": 822172,
+   "sha256": "cc61b67d865c16c2399e1cd3c9f73b5754276e0c2ca6b7156aa5f5350b3ea4d6"
+  },
+  {
+   "path": "SBI/PRESS RELEASE/FY24-25/Q2/SBI%2BLife%2BAFR%2BAd%2BI%2BSEBI.pdf",
+   "bytes": 828171,
+   "sha256": "0d068393398f7820c6ac08090f5f9f77e7b11651d6996bd8d8d764c88b6a33e3"
+  },
+  {
+   "path": "SBI/PRESS RELEASE/FY24-25/Q3/AFR%2BSEBI%2BResults_Dec%2B2025.pdf",
+   "bytes": 814658,
+   "sha256": "50c1d988b55d21a0d68fabfd1bb5b883d0be76965fb98cdc2efa4e8df0fc45e1"
+  },
+  {
+   "path": "SBI/PRESS RELEASE/FY24-25/Q4/SBI+Life+AFR+SEBI_16+_x+_25+cms_220426.pdf",
+   "bytes": 270531,
+   "sha256": "2dec8ccfb21847102ca35e80201ecff7d11e697823fa6abb104bbc393a9679bb"
+  },
+  {
+   "path": "SBI/PRESS RELEASE/FY25-26/Q1/sbi-life-afr-ad-i-sebi-july-2025.pdf",
+   "bytes": 822172,
+   "sha256": "cc61b67d865c16c2399e1cd3c9f73b5754276e0c2ca6b7156aa5f5350b3ea4d6"
+  },
+  {
+   "path": "SBI/PRESS RELEASE/FY25-26/Q2/SBI%2BLife%2BAFR%2BAd%2BI%2BSEBI.pdf",
+   "bytes": 828171,
+   "sha256": "0d068393398f7820c6ac08090f5f9f77e7b11651d6996bd8d8d764c88b6a33e3"
+  },
+  {
+   "path": "SBI/PRESS RELEASE/FY25-26/Q4/AFR%2BSEBI%2BResults_Dec%2B2025.pdf",
+   "bytes": 814658,
+   "sha256": "50c1d988b55d21a0d68fabfd1bb5b883d0be76965fb98cdc2efa4e8df0fc45e1"
+  },
+  {
+   "path": "SBI/PRESS RELEASE/FY25-26/Q4/SBI+Life+AFR+SEBI_16+_x+_25+cms_220426.pdf",
+   "bytes": 270531,
+   "sha256": "2dec8ccfb21847102ca35e80201ecff7d11e697823fa6abb104bbc393a9679bb"
+  },
+  {
+   "path": "SBI/QUATERLY REPORTS/FY23-24/Q1/sbi-life-financial-quarter-ended-june-30-2023.pdf",
+   "bytes": 132107,
+   "sha256": "ba1800d098175b998052dab4eb93a6befcb62efee4890c532a36456e67fc1825"
+  },
+  {
+   "path": "SBI/QUATERLY REPORTS/FY23-24/Q2/outcome-of-board-meeting-held-on-october-27-2023.pdf",
+   "bytes": 7027998,
+   "sha256": "dab3e52715bcae93c21cc78bfc18355472bbe2710830b3750fb0514ea76b95d9"
+  },
+  {
+   "path": "SBI/QUATERLY REPORTS/FY23-24/Q3/outcome-of-board-meeting-held-on-january-25-2024.pdf",
+   "bytes": 3191385,
+   "sha256": "ab0b2960e4dd2150324059af234b0888229130b8c0d5549de38be5cfbb729533"
+  },
+  {
+   "path": "SBI/QUATERLY REPORTS/FY23-24/Q4/outcome-of-board-meeting-held-on-26th-april-2024.pdf",
+   "bytes": 5745649,
+   "sha256": "1a2c46b10f88bb500f57e8c49d3e5608fa218a343e399da2b7ad24b281a00908"
+  },
+  {
+   "path": "SBI/QUATERLY REPORTS/FY24-25/Q1/outcome-of-board-meeting-held-on-24th-july-2024.pdf",
+   "bytes": 5795790,
+   "sha256": "4db92cf41e3e20f4d14cb532eb523b3bbadeb338e5c5888486d2dd8d7b016b8e"
+  },
+  {
+   "path": "SBI/QUATERLY REPORTS/FY24-25/Q2/outcome-of-board-meeting-held-on-october-23-2024.pdf",
+   "bytes": 5771348,
+   "sha256": "6211db2859551b78df3ebc1b0c71b12cc52421f7c9eca8beb51706d53ee467c8"
+  },
+  {
+   "path": "SBI/QUATERLY REPORTS/FY24-25/Q3/outcome-of-board-meeting-held-on-january-17-2025.pdf",
+   "bytes": 8826109,
+   "sha256": "6d664c891fda54e786b1c7347a892b40ec7859e5aac6f0bb760f31ee73787f48"
+  },
+  {
+   "path": "SBI/QUATERLY REPORTS/FY24-25/Q4/outcome-of-board-meeting-held-on-april-24-2025.pdf",
+   "bytes": 5133792,
+   "sha256": "ef5803e0da3bd72c1c234b09976898e31b2e3a980b3c0336db05cb0cdbc86f09"
+  },
+  {
+   "path": "SBI/QUATERLY REPORTS/FY25-26/Q1/outcome-of-board-meeting-held-on-july-24-2025.pdf",
+   "bytes": 2555465,
+   "sha256": "005f071b1b8a1db4c056c56d314dcb734794099cbe629ef53d51587e669a07ca"
+  },
+  {
+   "path": "SBI/QUATERLY REPORTS/FY25-26/Q2/Outcome%2BSep25.pdf",
+   "bytes": 5528540,
+   "sha256": "12e5529f231b91a1c935c82c390bdef310ec63e4116755b6fdaf6aaf74986707"
+  },
+  {
+   "path": "SBI/QUATERLY REPORTS/FY25-26/Q3/BM%2BOutcome%2BJan26.pdf",
+   "bytes": 9770894,
+   "sha256": "ee5df7a84cebecce20b50c1aa5ba96426251e117d8358f4c7818227a0542f432"
+  },
+  {
+   "path": "SBI/QUATERLY REPORTS/FY25-26/Q4/BM+Outcome+March+2026.pdf",
+   "bytes": 17139195,
+   "sha256": "545e4ea426b5a838ef6cf06ff8a0a2f2832cbfdc01fe5a7c373c59d0e6508315"
+  },
+  {
+   "path": "SBI/Shareholding_Patterns/FY23-24/Q1/shareholding-pattern-as-on-june-30-2023.pdf",
+   "bytes": 504559,
+   "sha256": "a0b071dd0a0531d668c5159d6a8f6cb0e322b3058da649482259dba9975b578e"
+  },
+  {
+   "path": "SBI/Shareholding_Patterns/FY23-24/Q2/shareholding-pattern-for-the-quarter-ended-september-2023.pdf",
+   "bytes": 604208,
+   "sha256": "67ba2ac0bb5a31b9ca57cf9bd8c8087fba6f0d85410db87cf3e0c03e57eb8f5d"
+  },
+  {
+   "path": "SBI/Shareholding_Patterns/FY23-24/Q3/shareholding-pattern-for-the-quarter-ended-december-2023.pdf",
+   "bytes": 522091,
+   "sha256": "57293dfbda0673682a64192b0e2d45fdb1ccceeecc197492930718ecf44f26a4"
+  },
+  {
+   "path": "SBI/Shareholding_Patterns/FY23-24/Q4/shareholding-pattern-for-the-quarter-ended-march-2024.pdf",
+   "bytes": 569660,
+   "sha256": "76308d6932ee696512373ffa58c10cebb13e52c80d7c881263cc42ff3d2abeef"
+  },
+  {
+   "path": "SBI/Shareholding_Patterns/FY24-25/Q1/shareholding-pattern-for-the-quarter-ended-june-30-2024.pdf",
+   "bytes": 136669,
+   "sha256": "3b5fcca46f737b0d4e5287f286e09e238099b482ad540499841997b5204ab952"
+  },
+  {
+   "path": "SBI/Shareholding_Patterns/FY24-25/Q2/shareholding-pattern-for-the-quarter-ended-september-2024.pdf",
+   "bytes": 526945,
+   "sha256": "fe18dc9864a62e90f493990aa9ef6b68a9cfde9a70e375b3e14e5c17635b1f81"
+  },
+  {
+   "path": "SBI/Shareholding_Patterns/FY24-25/Q3/shareholding-pattern-for-the-quarter-ended-september-2024.pdf",
+   "bytes": 579377,
+   "sha256": "9347ff834e0ab836a659d805185cba0e919a605e3215974435b0de39b60242bd"
+  },
+  {
+   "path": "SBI/Shareholding_Patterns/FY24-25/Q4/shareholding-pattern-for-the-quarter-ended-march-31-2025.pdf",
+   "bytes": 526945,
+   "sha256": "fe18dc9864a62e90f493990aa9ef6b68a9cfde9a70e375b3e14e5c17635b1f81"
+  },
+  {
+   "path": "SBI/Shareholding_Patterns/FY25-26/Q1/SBI%2BLife_SHP_Q1_FY2025-26_Website.pdf",
+   "bytes": 458872,
+   "sha256": "db229382f1cf2a93e9465ab1e974184f8f902adf0a41929c181473109fad91ec"
+  },
+  {
+   "path": "SBI/Shareholding_Patterns/FY25-26/Q2/SBI%2BLife_SHP_Q2_FY2025-26_Website.pdf",
+   "bytes": 639049,
+   "sha256": "c101a610c11bee237e2a1514db4569b2885557c1f97cde3e889b88b86d3aea77"
+  },
+  {
+   "path": "SBI/Shareholding_Patterns/FY25-26/Q3/SHAREHOLDING+PATTERN+FOR+THE+QUARTER+ENDED+DECEMBER+2025.pdf",
+   "bytes": 539425,
+   "sha256": "49096a367e64c1c8dadc523da4d692cc49f2935d66669040b56cf8a902324ca8"
+  },
+  {
+   "path": "SBI/Shareholding_Patterns/FY25-26/Q4/SBILIFE+SHP+Q4-2025-26_31.03.2026_Website.pdf",
+   "bytes": 604043,
+   "sha256": "4a21847c26072881324cd4cade0677cb8087f07616f78fe9be8d9f62db6b08eb"
+  },
+  {
+   "path": "SBI/UNCLAIMED DIVIDENT/SBI Life - Consolidated Unclaimed Dividend List_FY 2021 to FY 2026.pdf",
+   "bytes": 9278242,
+   "sha256": "b66fefb1654a9bf37f25ec10c6b7566469c53c10ddb5f4ca8c02b85d06c4ce21"
+  }
+ ]
+}
